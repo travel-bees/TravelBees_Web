@@ -9,8 +9,8 @@ interface SeoOptions {
   jsonLd?: Record<string, unknown>;
 }
 
-const SITE = "Travelbees";
-const BASE = "https://www.travelbees.in";
+const SITE = "Travel Bees Holidays";
+const BASE = "https://travelbeesholidays.com";
 
 function setMeta(attr: "name" | "property", key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);

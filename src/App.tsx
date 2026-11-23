@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import headerLogo from "./assets/logo.png";
 import { AppProvider } from "./lib/app-context";
 import { isHomeSection } from "./lib/sections";
 import { scrollToId, useRoute } from "./lib/router";
@@ -48,6 +49,22 @@ function Routes() {
 }
 
 export default function App() {
+  useEffect(() => {
+    // Ensure the browser tab favicon always displays the header logo across all routes
+    const iconLinks = document.querySelectorAll<HTMLLinkElement>("link[rel*='icon']");
+    if (iconLinks.length > 0) {
+      iconLinks.forEach((link) => {
+        link.href = headerLogo;
+      });
+    } else {
+      const link = document.createElement("link");
+      link.rel = "icon";
+      link.type = "image/png";
+      link.href = headerLogo;
+      document.head.appendChild(link);
+    }
+  }, []);
+
   return (
     <AppProvider>
       <OpeningAnimation />
