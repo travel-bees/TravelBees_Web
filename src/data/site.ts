@@ -13,7 +13,7 @@ export const site = {
   city: "Bengaluru",
   region: "Karnataka",
   country: "India",
-  addressLine: "Bengaluru, Karnataka, India",
+  addressLine: "1181/m, 12th Main Rd, Srinagar, Banashankari 1st Stage, Bengaluru, Karnataka 560050",
   addressNote: "",
   phone: "+91 7975765633",
   phoneHref: "tel:+917975765633",

@@ -2,6 +2,7 @@ import type { GroupDeparture } from "./types";
 import mmMain from "../images/Magical Malaysia/main.jpg";
 import teMain from "../images/Thailand Escape/main.jpg";
 import ttMain from "../images/Tropical Thailand/main.jpg";
+import vnMain from "../images/International/Vietnam.avif";
 
 /**
  * Fixed-departure group tours.
@@ -37,6 +38,34 @@ export const departures: GroupDeparture[] = [
     imageId: mmMain,
     packageSlug: "malaysia-highlights",
   },
+  // {
+  //   id: "th-grand-tour-jan",
+  //   destination: "Grand Thailand Explorer",
+  //   country: "Pattaya · Bangkok · Phuket · Krabi",
+  //   departureDate: "10 January 2026",
+  //   month: "January",
+  //   duration: "8N / 9D",
+  //   price: 104999,
+  //   originalPrice: 112000,
+  //   tripType: "International",
+  //   badge: "Bestseller",
+  //   imageId: ttMain,
+  //   packageSlug: "thailand-grand-tour",
+  // },
+  // {
+  //   id: "vn-phuquoc-mar",
+  //   destination: "Beautiful Vietnam",
+  //   country: "Ha Noi · Ha Long · Phu Quoc",
+  //   departureDate: "12 March 2027",
+  //   month: "March",
+  //   duration: "6N / 7D",
+  //   price: 72999,
+  //   originalPrice: 82999,
+  //   tripType: "International",
+  //   badge: "Trending",
+  //   imageId: vnMain,
+  //   packageSlug: "vietnam-highlights",
+  // },
   // {
   //   id: "th-pk-dec",
   //   destination: "Tropical Thailand",

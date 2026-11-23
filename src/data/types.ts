@@ -3,6 +3,8 @@ export interface ItineraryDay {
   title: string;
   description: string;
   meals?: string;
+  bullets?: string[];
+  image?: string | number;
 }
 
 export interface Hotel {

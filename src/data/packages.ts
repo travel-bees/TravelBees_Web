@@ -25,6 +25,13 @@ import tb3 from "../images/Tropical Bali/3.jfif";
 import tb4 from "../images/Tropical Bali/4.jfif";
 
 import baliImg from "../images/International/Bali.jpg";
+import dubaiImg from "../images/International/Dubai.jpg";
+
+import vnMain from "../images/International/Vietnam.avif";
+import vn1 from "../images/Vietnam/image1.png";
+import vn2 from "../images/Vietnam/image2.png";
+import vn3 from "../images/Vietnam/image3.png";
+import vn4 from "../images/Vietnam/image4.png";
 
 /**
  * NOTE: Prices are indicative starting prices used as placeholders.
@@ -119,83 +126,152 @@ export const packages: TravelPackage[] = [
   //   featured: true,
   // },
   // {
-  //   slug: "vietnam-highlights",
-  //   name: "Vietnam Highlights",
-  //   destination: "Vietnam",
-  //   region: "International",
-  //   category: "International",
-  //   duration: "5N / 6D",
-  //   nights: 5,
-  //   tripType: "International · Group & Private",
-  //   styles: ["Group Tour", "Private"],
-  //   startingCity: "Bengaluru (BLR)",
-  //   bestTime: "Oct – Apr",
-  //   price: 72000,
-  //   priceLabel: "₹72,000",
-  //   imageId: 38100494,
-  //   galleryIds: [37888225, 35222851, 30634746, 38116420],
-  //   tagline: "Limestone bays, lantern streets and pho at dawn",
-  //   description:
-  //     "Hanoi's old quarter, an overnight cruise through Ha Long Bay's karsts, Hoi An's lantern-lit lanes and the rice terraces of northern Vietnam.",
-  //   overview:
-  //     "Six days that cover Vietnam's greatest hits without rushing. You'll wake up on a junk boat in Ha Long Bay, learn to fold banh mi in Hoi An, and end with a bowl of bun cha in a Hanoi alley. Flights, cruises and transfers are all pre-booked.",
-  //   highlights: [
-  //     "Overnight cruise among Ha Long Bay's limestone islands",
-  //     "Lantern-lit evening walk through Hoi An ancient town",
-  //     "Street-food tour in Hanoi's Old Quarter",
-  //     "Optional sunset boat ride on the Thu Bon river",
-  //   ],
-  //   itinerary: [
-  //     { day: "Day 01", title: "Arrive Hanoi", description: "Airport pickup, hotel check-in and an evening walk around Hoan Kiem Lake." },
-  //     { day: "Day 02", title: "Hanoi City", description: "Temple of Literature, Ho Chi Minh complex and a street-food tasting trail." },
-  //     { day: "Day 03", title: "Hanoi → Ha Long Bay", description: "Transfer to the harbour, board the cruise, kayaking and a sunset deck dinner." },
-  //     { day: "Day 04", title: "Ha Long → Hoi An", description: "Tai chi on deck, cave visit, then fly to Da Nang and transfer to Hoi An." },
-  //     { day: "Day 05", title: "Hoi An", description: "Ancient town walk, Japanese Bridge, tailor visit and a lantern-lit boat ride." },
-  //     { day: "Day 06", title: "Departure", description: "Morning at leisure and transfer to Da Nang airport." },
-  //   ],
-  //   inclusions: [
-  //     "5 nights: 2 in Hanoi hotels, 1 on a Ha Long cruise, 2 in Hoi An",
-  //     "Daily breakfast, 1 cruise lunch and 1 dinner",
-  //     "Overnight Ha Long Bay cruise with kayaking",
-  //     "Internal flight Hanoi → Da Nang",
-  //     "All transfers in private air-conditioned vehicles",
-  //     "English-speaking coordinator on group departures",
-  //   ],
-  //   exclusions: [
-  //     "International airfare",
-  //     "Vietnam e-visa fee and visa stamping charges",
-  //     "Most lunches and dinners",
-  //     "Travel insurance",
-  //     "Optional activities and personal expenses",
-  //   ],
-  //   hotels: [
-  //     { city: "Hanoi", stay: "3★ hotel, Old Quarter", nights: "2 nights" },
-  //     { city: "Ha Long Bay", stay: "Cruise cabin with balcony", nights: "1 night" },
-  //     { city: "Hoi An", stay: "Boutique hotel near Ancient Town", nights: "2 nights" },
-  //   ],
-  //   experiences: [
-  //     "Banh mi and egg-coffee making session",
-  //     "Lantern boat ride on the Thu Bon river",
-  //     "Optional My Son Sanctuary sunrise tour",
-  //     "Tailor fitting in Hoi An's old town",
-  //   ],
-  //   importantInfo: [
-  //     "Vietnam requires an e-visa for Indian passport holders; apply at least 10 working days before travel.",
-  //     "Cruise cabin allocation is decided by the operator and cannot be pre-selected.",
-  //     "Light cotton clothing and a rain shell are recommended year-round.",
-  //   ],
-  //   cancellation: [
-  //     "30+ days before departure: 20% of trip cost retained",
-  //     "15–29 days before departure: 50% of trip cost retained",
-  //     "Within 14 days: non-refundable",
-  //     "Cruise and internal flight tickets are non-refundable once issued.",
-  //   ],
-  //   faqs: [
-  //     { q: "When is the best time to visit Vietnam?", a: "October to April is the sweet spot for the north and centre. The south stays warm year-round with short afternoon showers." },
-  //     { q: "Is Vietnam good for a first international trip?", a: "Very. It's affordable, food-forward, well connected and only a short flight from India." },
-  //     { q: "Can you add Sapa or Phu Quoc?", a: "Yes — Sapa's rice terraces need two extra nights, and Phu Quoc's beaches make a relaxed three-night finish." },
-  //   ],
-  //   featured: true,
+  // slug: "vietnam-highlights",
+  // name: "Beautiful Vietnam",
+  // destination: "Vietnam",
+  // region: "International",
+  // category: "International",
+  // duration: "6N / 7D",
+  // nights: 6,
+  // tripType: "International · Group & Private",
+  // styles: ["Group Tour", "Family", "Adventure", "Private"],
+  // startingCity: "Bengaluru (BLR)",
+  // bestTime: "Year-Round · Oct – Apr",
+  // price: 72999,
+  // priceLabel: "₹72,999",
+  // originalPrice: 82999,
+  // originalPriceLabel: "₹82,999",
+  // imageId: vnMain,
+  // galleryIds: [vn1, vn2, vn3, vn4, tt1],
+  // tagline: "Hanoi City, Ha Long Bay Luxury Overnight Cruise, Grand World Venice & Phu Quoc 4-Island Cable Car",
+  // description:
+  // "Discover the enchanting wonders of Vietnam across 7 unforgettable days — from the historic heritage of Hanoi and an overnight luxury cruise amidst Ha Long Bay's dramatic limestone karsts to the tropical paradise of Phu Quoc, featuring European-inspired Grand World, a 4-island speedboat adventure with the world's longest cable car, and a full day at Vinpearl Safari & VinWonders.",
+  // overview:
+  // "An extraordinary 7-day, 6-night journey through the cultural, natural, and island highlights of Vietnam with tourist e-visa included. Begin in Hanoi with guided tours of the Ho Chi Minh Mausoleum, One Pillar Pagoda, Tran Quoc Pagoda, and the famous Train Street. Sail through UNESCO-listed Ha Long Bay aboard an overnight luxury cruise with fresh seafood, kayaking, and cooking demonstrations. Then fly south to Phu Quoc Island to experience the romantic canals of Grand World, speedboating across 4 pristine coral islands, riding the world's longest Hon Thom Cable Car, and thrilling wildlife and theme park fun at Vinpearl Safari and VinWonders. Available in 3-Star (₹72,999) and 4-Star (₹82,999) hotel & resort packages.",
+  // highlights: [
+  // "Vietnam single-entry tourist e-visa included",
+  // "Guided Hanoi city tour: Ho Chi Minh Mausoleum, One Pillar Pagoda, Tran Quoc Pagoda & Train Street",
+  // "Overnight luxury cruise in UNESCO-listed Ha Long Bay with all onboard meals & balcony cabin",
+  // "Kayaking through limestone karst grottos and exploring the majestic Surprising Cave (Hang Sung Sot)",
+  // "Onboard Vietnamese cooking class and sunrise Tai Chi on the cruise sun-deck",
+  // "Grand World Phu Quoc exploration: Venice canals, street performances & bamboo architecture",
+  // "Phu Quoc 4-island speedboat tour with snorkeling at Hon Gam Ghi, SUP & flycam photo sessions",
+  // "Ride the world's longest 3-wire sea cable car to Hon Thom Island with panoramic ocean views",
+  // "Full-day admission to Vinpearl Safari (Southeast Asia's largest open zoo) & VinWonders theme park",
+  // "Daily breakfasts, 2 lunches, 1 brunch, and 1 set-menu cruise dinner included",
+  // "Private door-to-door airport and sightseeing transfers in comfortable AC vehicles",
+  // ],
+  // itinerary: [
+  // {
+  // day: "Day 01",
+  // title: "Ha Noi Arrival ➔ Half-Day Sightseeing City Tour (Private Tour)",
+  // image: vn1,
+  // description:
+  // "Upon arrival at Ha Noi International Airport, receive a warm welcome from our Travelbees representative and private transfer to your city center hotel for check-in. In the afternoon, meet your English-speaking guide for a guided Hanoi sightseeing tour. Visit the historic Ho Chi Minh Mausoleum, the final resting place of the revolutionary leader who liberated Vietnam, followed by the iconic 11th-century One Pillar Pagoda rising from a lotus pool. Continue to the historic Train Street to watch trains navigate the narrow residential corridor while enjoying local drinks. Visit Tran Quoc Pagoda, the oldest pagoda in Hanoi, serenely set on an islet in West Lake. Spend your evening at leisure exploring Hanoi's vibrant Old Quarter and strolling around Hoan Kiem Lake (Sword Lake). Overnight stay in Ha Noi.",
+  // },
+  // {
+  // day: "Day 02",
+  // title: "Ha Noi to Ha Long Bay ➔ Luxury Overnight Cruise with Kayaking (B, L, D)",
+  // image: vnMain,
+  // description:
+  // "At 08:15 AM, board your comfortable coach transfer from Hanoi to world-famous Ha Long Bay. Arrive at Tuan Chau Harbour around noon, complete safety briefing, and check in to your cruise cabin. Savor a delightful lunch of fresh regional seafood as the vessel glides across emerald waters past thousands of limestone islets. In the afternoon, kayak through magnificent karst landscapes, swim in tranquil bays, or unwind on the sun-deck. Participate in a sunset Vietnamese cooking class hosted by the onboard chef. In the evening, enjoy a sumptuous multi-course dinner of Vietnamese and Asian specialties under the stars, followed by happy-hour drinks or squid fishing. Overnight stay aboard the cruise. (Breakfast, Lunch, Dinner included)",
+  // },
+  // {
+  // day: "Day 03",
+  // title: "Ha Long Bay Surprising Cave ➔ Return Transfer to Ha Noi (B, BR)",
+  // image: vnMain,
+  // description:
+  // "Greet the morning at 06:15 AM with a revitalizing Tai Chi session on the sun-deck, followed by breakfast with hot coffee and tea. At 08:00 AM, explore the magnificent Surprising Cave (Hang Sung Sot), renowned for its awe-inspiring chambers of illuminated stalactites and stalagmites. Return to the cruise, check out of your cabin, and relish a traditional Vietnamese brunch buffet while gently cruising back to Tuan Chau Pier. Disembark at noon for your scenic return drive to Ha Noi. Enjoy a free evening to browse night markets, taste authentic pho and egg coffee, and shop for souvenirs. Overnight stay in Ha Noi. (Breakfast, Brunch included)",
+  // },
+  // {
+  // day: "Day 04",
+  // title: "Ha Noi to Phu Quoc Flight ➔ Grand World 'Sleepless City' (B)",
+  // image: vn2,
+  // description:
+  // "After breakfast at your hotel, check out and enjoy a private transfer to Hanoi Airport for your domestic flight to the tropical paradise island of Phu Quoc. Upon arrival, meet our representative and transfer to your beachfront hotel or resort to check in. At 04:30 PM, transfer to Grand World Phu Quoc — the dazzling European-inspired entertainment and shopping hub. Take a scenic walking tour along the romantic Venice River canal, explore the Mini Shanghai Food Street, watch dynamic street art and musical performances, and capture photos against the impressive bamboo architecture at Urban Park. Return to your hotel for an overnight stay in Phu Quoc. (Breakfast included)",
+  // },
+  // {
+  // day: "Day 05",
+  // title: "Phu Quoc 4-Island Speedboat Tour & Hon Thom Cable Car (B, L)",
+  // image: tt1,
+  // description:
+  // "Start the day with breakfast before embarking on a premier island adventure across the An Thoi archipelago. Visit a local Pearl Farm to discover pearl cultivation techniques. Board a speedboat to explore pristine coral reefs: snorkel in crystal-clear waters at Hon Gam Ghi, relax and swim on the powdery shores of Hon May Rut Trong, and enjoy complimentary flycam video and SUP photography. Cruise to Hon Thom Island for an extensive buffet lunch. Experience the world-famous Hon Thom Cable Car — the Guinness-certified longest 3-wire sea cable car in the world — soaring above fishing villages and turquoise waters with 360-degree panoramic views. Return to your hotel in the evening for an overnight stay in Phu Quoc. (Breakfast, Lunch included)",
+  // },
+  // {
+  // day: "Day 06",
+  // title: "Full-Day Vinpearl Safari & VinWonders Theme Park (B)",
+  // image: vn3,
+  // description:
+  // "Enjoy breakfast and set off for an exhilarating day of adventure. Begin at Vinpearl Safari — Southeast Asia's largest open conservation wildlife park. Experience the energetic African 'Zulu' welcome dance, enjoy the intelligent bird show, and ride the open safari bus to get up close with lions, rhinos, and feed friendly giraffes and elephants by hand. In the afternoon, immerse yourself in VinWonders Phu Quoc — one of Asia's top theme parks. Marvel at fairytale castles, conquer adrenaline-pumping rollercoasters and water slides, and discover the gigantic Sea Shell Aquarium housing thousands of exotic marine creatures, complete with a live Mermaid performance. Return to your resort for an overnight stay in Phu Quoc. (Breakfast included)",
+  // },
+  // {
+  // day: "Day 07",
+  // title: "Phu Quoc Leisure Morning ➔ Airport Departure (B)",
+  // image: vn4,
+  // description:
+  // "Savor a leisurely breakfast by the sea and enjoy your final moments relaxing at the resort pool or strolling on the beach. Complete check-out formalities and meet your driver for a private air-conditioned transfer to Phu Quoc International Airport for your departure flight, bidding farewell to Vietnam with unforgettable memories! (Breakfast included)",
+  // },
+  // ],
+  // inclusions: [
+  // "Vietnam single-entry tourist e-visa included",
+  // "6 nights accommodation: 2N Ha Noi + 1N Ha Long Bay Cruise + 3N Phu Quoc",
+  // "Pricing options: ₹72,999 per person (3-Star Hotels) / ₹82,999 per person (4-Star Hotels & Resorts)",
+  // "Overnight luxury Ha Long Bay cruise with private ocean view cabin",
+  // "Meals as stated: Daily breakfasts, 2 lunches, 1 brunch, and 1 set-menu cruise dinner",
+  // "Half-day guided Ha Noi city tour: Ho Chi Minh Mausoleum, One Pillar Pagoda, Tran Quoc Pagoda & Train Street",
+  // "Ha Long Bay kayaking, morning Tai Chi session, Surprising Cave entry & onboard cooking class",
+  // "Phu Quoc 4-Island tour by speedboat with island buffet lunch, snorkeling gear, flycam & SUP photos",
+  // "Hon Thom Cable Car ticket — world's longest 3-wire sea cable car ride with panoramic views",
+  // "Grand World Phu Quoc visit: Venice River canal sightseeing, Urban Park & street performances",
+  // "Full-day Vinpearl Safari admission with safari bus tour, animal shows & giraffe feeding",
+  // "Full-day VinWonders theme park admission: thrilling rides, water park & giant Sea Shell Aquarium with Mermaid show",
+  // "Private door-to-door airport pickups, drop-offs, and intercity transfers in comfortable AC vehicles",
+  // "Experienced English-speaking tour guide for sightseeing excursions",
+  // "Complimentary bottled water during all road transfers",
+  // "24/7 hotline support & local tour coordination throughout your trip",
+  // ],
+  // exclusions: [
+  // "International and domestic flight tickets (quoted on request with best fares)",
+  // "GST – 5% government service tax",
+  // "TCS – 2% (refundable tax credit)",
+  // "Travel and medical insurance",
+  // "Personal expenses, drinks, and optional activities (Train street drinks, Teddy Bear Museum, Hon Roi sea walking)",
+  // "Tips for tour guides and drivers (discretionary)",
+  // "Early check-in on arrival and late check-out on departure",
+  // ],
+  // hotels: [
+  // { city: "Ha Noi", stay: "3/4 Star Hotels (3★: ₹72,999 / 4★: ₹82,999)", nights: "2 nights" },
+  // { city: "Ha Long Bay", stay: "3/4 Star Luxury Cruise (Ocean View Cabin)", nights: "1 night" },
+  // { city: "Phu Quoc", stay: "3/4 Star Hotels (Ocean View Resort)", nights: "3 nights" },
+  // ],
+  // experiences: [
+  // "Overnight cruising among Ha Long Bay's UNESCO limestone karsts and kayaking in emerald lagoons",
+  // "Walking the romantic Venice canals and Mini Shanghai Food Street at Grand World Phu Quoc",
+  // "Soaring over the turquoise ocean on the world's longest 3-wire Hon Thom Cable Car",
+  // "Close-up wildlife safari encounters and giraffe feeding at Vinpearl Safari",
+  // "Fairytale castles, water park thrills and giant aquarium Mermaid show at VinWonders",
+  // "Historic Hanoi sights: Ho Chi Minh Mausoleum, One Pillar Pagoda and iconic Train Street",
+  // ],
+  // importantInfo: [
+  // "Passport must have at least 6 months validity from the date of arrival with minimum 2 blank pages.",
+  // "Vietnam single-entry tourist e-visa is included in the package — our team handles all processing and documentation.",
+  // "Standard hotel check-in time is 2:00 PM and check-out is 12:00 PM.",
+  // "Bring comfortable walking shoes for sightseeing, and swimwear, dry clothes, and sunscreen for Ha Long Bay and Phu Quoc island tours.",
+  // "Child policy: Children under 4 years sharing bed and seat with parents are free of charge; age 3-6 years at 50% without bed / 75% with extra bed; age 7-10 years at 75% without bed / 100% with extra bed; age 11+ charged as adult.",
+  // ],
+  // cancellation: [
+  // "30+ days before departure: 10% service fee along with any non-refundable costs retained",
+  // "16–29 days before departure: 50% of total tour cost retained",
+  // "Within 15 days of departure: 100% of tour cost retained (non-refundable)",
+  // "Air tickets, visa fees, and cruise permits are non-refundable once issued.",
+  // ],
+  // faqs: [
+  // { q: "What is the difference between the 3-star (₹72,999) and 4-star (₹82,999) options?", a: "The 3-star option (₹72,999) includes handpicked city hotels (such as La Passion Classic in Hanoi and GAIA in Phu Quoc) with boutique cruise cabins. The 4-star upgrade (₹82,999) features premium properties (such as La Casa Hotel in Hanoi and Amarin Resort & Spa in Phu Quoc) with deluxe cruise suites and enhanced resort amenities. Both tiers include the Vietnam tourist e-visa." },
+  // { q: "Are internal flights between Hanoi and Phu Quoc included?", a: "Internal domestic flights can be quoted and booked as an add-on at best live airline fares with checked baggage included." },
+  // { q: "Are vegetarian and Indian food options available?", a: "Yes, vegetarian and Indian meal options are readily available in Hanoi and Phu Quoc, and the Ha Long cruise caters to dietary preferences with advance notice." },
+  // { q: "Is this package suitable for families with children?", a: "Absolutely! With Vinpearl Safari, VinWonders theme park, the Hon Thom Cable Car, Grand World, and cruise kayaking, it is one of our top-rated family vacation packages." },
+  // ],
+  // featured: true,
   // },
   {
     slug: "thailand-pattaya-bangkok",
@@ -221,6 +297,7 @@ export const packages: TravelPackage[] = [
     overview:
       "A thrilling, all-inclusive 5-day holiday covering the very best of Pattaya and Bangkok with all meals included. From unforgettable tiger encounters at Tiger Topia to high-speed boating across turquoise waters to Coral Island, exploring Pattaya's famous Floating Market on a traditional rowing boat, admiring Bangkok's sacred Golden and Marble Buddha temples, cruising the Chao Phraya River by night with dinner and live entertainment, and getting up close with wildlife at Safari World & Marine Park — every transfer, meal, entry ticket, and tour is seamlessly arranged.",
     highlights: [
+      "Round-trip international flights included",
       "Enroute Tiger Topia visit with entry ticket & photo opportunities",
       "World-class Alcazar Cabaret Show with private transfers in Pattaya",
       "Coral Island tour by high-speed speedboat with beach fun & water sports",
@@ -265,7 +342,7 @@ export const packages: TravelPackage[] = [
       },
     ],
     inclusions: [
-      "International airfare (flights from Bengaluru/India quoted on request)",
+      "International round-trip airfare (Bengaluru / India)",
       "4 nights accommodation in handpicked 3–4★ hotels (3N Pattaya + 1N Bangkok)",
       "All meals included: Daily breakfasts, lunches, and dinners as per itinerary",
       "Bangkok (BKK) Airport pickup and departure drop-off in private AC vehicle",
@@ -285,10 +362,12 @@ export const packages: TravelPackage[] = [
       "Travel and medical insurance",
       "Personal expenses, laundry, tips, and camera/video fees at attractions",
       "Early check-in and late check-out charges at hotels",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
     ],
     hotels: [
-      { city: "Pattaya", stay: "3★/4★ hotel in Pattaya", nights: "3 nights" },
-      { city: "Bangkok", stay: "3★/4★ hotel in Bangkok", nights: "1 night" },
+      { city: "Pattaya", stay: "3/4 Star Hotels", nights: "3 nights" },
+      { city: "Bangkok", stay: "3/4 Star Hotels", nights: "1 night" },
     ],
     experiences: [
       "Thrilling wildlife encounters and photos with big cats at Tiger Topia",
@@ -354,42 +433,48 @@ export const packages: TravelPackage[] = [
       {
         day: "Day 01",
         title: "Phuket Airport Arrival ➡️ Krabi Hotel Transfer",
+        image: ttMain,
         description:
           "Arrive at Phuket International Airport where our friendly Travelbees representative welcomes you. Settle into a comfortable, air-conditioned vehicle for a scenic coastal drive to your hotel in Krabi. Complete check-in and enjoy the remainder of the day at leisure — unwind by the swimming pool, catch a tropical sunset on Ao Nang Beach, or explore lively night markets. Overnight stay in Krabi.",
       },
       {
         day: "Day 02",
         title: "Krabi 4 Islands Tour by Speedboat 🏝️",
+        image: tt1,
         description:
           "After breakfast at the hotel, embark on Krabi's famous 4 Islands Tour by speedboat. Visit Chicken Island (Koh Gai) with its unique rock formation, walk across the stunning natural sandbar connecting Tup and Mor Islands at low tide, and relax on the powdery white beaches of Koh Poda. Explore the sacred Phra Nang Cave Beach framed by towering limestone cliffs. Enjoy an included beachside lunch, with plenty of time for swimming and snorkeling over colorful coral reefs. Return to your hotel for dinner and an overnight stay in Krabi.",
       },
       {
         day: "Day 03",
         title: "Krabi Jungle Adventure (Emerald Pool, Hot Springs & Tiger Cave) 🌿",
+        image: tt2,
         description:
           "Fuel up with breakfast and head out for a day of inland rainforest exploration. Take a refreshing swim in the crystal-clear turquoise waters of the natural Emerald Pool (Sa Morakot), followed by a soothing dip in the thermal waters of the Klong Thom Hot Springs Waterfall. Enjoy lunch, then visit the iconic Tiger Cave Temple (Wat Tham Suea), famous for its tranquil jungle meditation caves and panoramic 360-degree viewpoint overlooking Krabi's limestone karsts. Return to your hotel for a relaxing evening and overnight stay in Krabi.",
       },
       {
         day: "Day 04",
         title: "Krabi ➡️ Phuket with Enroute Half-Day City Tour & Phuket Old Town 🏛️",
+        image: tt3,
         description:
           "Enjoy breakfast and check out from your Krabi hotel as you journey towards Phuket. Enroute, experience a guided half-day Phuket city tour. Walk through the charming Sino-Portuguese architecture, trendy cafés, and vibrant street art of historic Phuket Old Town. Stop at popular scenic viewpoints overlooking Phuket's bays and visit local cultural highlights. Arrive at your Phuket hotel, check in, and spend the evening enjoying the buzzing beach promenade, sunset drinks, or shopping at Patong/Kata. Overnight stay in Phuket.",
       },
       {
         day: "Day 05",
         title: "Full-Day Phi Phi Islands & Maya Bay by Speedboat 🌊",
+        image: tt1,
         description:
           "Start your morning with breakfast before boarding a speedboat for a full-day adventure across the world-renowned Phi Phi archipelago. Cruise into legendary Maya Bay (famed from 'The Beach'), swim in the emerald waters of Pileh Lagoon, pass the mysterious Viking Cave, and see wild monkeys at Monkey Beach. Savor a delicious international buffet lunch on Phi Phi Don, followed by incredible snorkeling sessions in crystal-clear waters teeming with tropical marine life. Cruise back to Phuket in the late afternoon for a farewell dinner and overnight stay in Phuket.",
       },
       {
         day: "Day 06",
         title: "Leisure Morning & Phuket Airport Transfer ✈️",
+        image: tt4,
         description:
           "Enjoy a leisurely breakfast at your resort. Spend your last hours doing some last-minute souvenir shopping, having a soothing traditional Thai massage, or taking a final dip in the sea. Complete check-out and board your private transfer to Phuket International Airport for your flight back home, filled with wonderful memories and photos of Krabi and Phuket!",
       },
     ],
     inclusions: [
-      "International airfare (flights from Bengaluru/India quoted on request)",
+      "International round-trip airfare (Bengaluru / India)",
       "5 nights accommodation in verified 3–4★ handpicked hotels (3 nights Krabi, 2 nights Phuket)",
       "All meals included: Daily breakfasts, lunches, and dinners as per itinerary",
       "Full-day Krabi 4 Islands tour by speedboat with lunch and snorkeling gear",
@@ -403,12 +488,14 @@ export const packages: TravelPackage[] = [
     exclusions: [
       "National Park entrance fees for Krabi & Phi Phi (payable directly on site, per local regulation)",
       "Optional water sports (parasailing, scuba, sea walking)",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
       "Travel and medical insurance",
       "Personal expenses, laundry, tips, and minibar",
     ],
     hotels: [
-      { city: "Krabi", stay: "3★/4★ Resort, Ao Nang / Krabi", nights: "3 nights" },
-      { city: "Phuket", stay: "3★/4★ Beach Resort, Patong / Kata", nights: "2 nights" },
+      { city: "Krabi", stay: "3/4 Star Hotels", nights: "3 nights" },
+      { city: "Phuket", stay: "3/4 Star Hotels", nights: "2 nights" },
     ],
     experiences: [
       "Speedboating through Krabi's 4 iconic islands and walking the Tup Island sandbar",
@@ -436,6 +523,174 @@ export const packages: TravelPackage[] = [
     ],
     featured: true,
   },
+  // {
+  // slug: "thailand-grand-tour",
+  // name: "Grand Thailand Explorer",
+  // destination: "Thailand",
+  // region: "International",
+  // category: "International",
+  // duration: "8N / 9D",
+  // nights: 8,
+  // tripType: "International · Group & Private",
+  // styles: ["Group Tour", "Family", "Adventure", "Private"],
+  // startingCity: "Bengaluru (BLR)",
+  // bestTime: "Year-Round · Nov – Apr",
+  // price: 104999,
+  // priceLabel: "₹1,04,999",
+  // originalPrice: 112000,
+  // originalPriceLabel: "₹1,12,000",
+  // imageId: ttMain,
+  // galleryIds: [te1, te2, te3, te4, ttMain, tt1, tt2, tt3, tt4],
+  // tagline: "Pattaya Coral Island & Alcazar, Bangkok Temples & Dinner Cruise, Phuket Phi Phi Islands & Krabi 4 Islands",
+  // description:
+  // "Experience the ultimate complete journey across Thailand over 9 incredible days — Pattaya's Coral Island & Alcazar Cabaret, Bangkok's sacred temples & luxury Chao Phraya Dinner Cruise, flight to Phuket for the iconic Phi Phi Islands & Maya Bay, scenic transfer to Krabi with Phuket Old Town tour, and Krabi's 4 Islands speedboat tour with all meals included.",
+  // overview:
+  // "The definitive 9-day Thailand holiday combining the lively entertainment of Pattaya, the rich cultural heritage and dinner cruise of Bangkok, the breathtaking turquoise waters of Phuket and Phi Phi Islands, and the dramatic limestone formations of Krabi. Every flight connection, private transfer, 3/4 Star Hotel stay, entry ticket, and meal is seamlessly arranged for an unforgettable vacation.",
+  // highlights: [
+  // "Round-trip international flights & Bangkok to Phuket domestic flight included",
+  // "Enroute Tiger Topia visit with entry ticket & photo opportunities",
+  // "World-class Alcazar Cabaret Show with private transfers in Pattaya",
+  // "Coral Island tour by high-speed speedboat with beach lunch",
+  // "Pattaya City Tour: Big Buddha Temple & world-famous Gems Gallery visit",
+  // "Pattaya Floating Market visit with entry ticket and traditional rowing boat ride",
+  // "Pattaya to Bangkok transfer with Golden Buddha & Marble Buddha temple tour",
+  // "Chao Phraya River luxury dinner cruise with international buffet & live music",
+  // "Flight transfer from Bangkok to Phuket with relaxation & beach leisure",
+  // "Full-day Phi Phi Islands & Maya Bay tour by speedboat with buffet lunch & snorkeling",
+  // "Phuket to Krabi scenic transfer with enroute Phuket Old Town city tour",
+  // "Full-day Krabi 4-Island tour by speedboat with beach lunch and snorkeling gear",
+  // "All meals included: Daily breakfasts, lunches, and dinners throughout the tour",
+  // "All airport, intercity & sightseeing transfers in private AC vehicles",
+  // ],
+  // itinerary: [
+  // {
+  // day: "Day 01",
+  // title: "BKK Airport Arrival ➔ Enroute Tiger Topia ➔ Pattaya & Alcazar Show 🐯",
+  // image: te1,
+  // description:
+  // "Arrive at Bangkok (BKK) International Airport where our friendly Travelbees representative warmly welcomes you. Board your private air-conditioned vehicle and begin your scenic transfer to Pattaya. Enroute, visit Tiger Topia with entry ticket included — marvel at the magnificent tigers, take memorable photos, and enjoy an included breakfast/lunch. Arrive in Pattaya and check in to your hotel with time to relax and refresh. In the evening, enjoy a private transfer to the world-famous Alcazar Cabaret Show, witnessing a dazzling production of music, dance, and state-of-the-art stagecraft. Savor a delicious dinner and relax with an overnight stay in Pattaya. (All meals included)",
+  // },
+  // {
+  // day: "Day 02",
+  // title: "Coral Island Tour by Speedboat & Beach Leisure 🏖️",
+  // image: te2,
+  // description:
+  // "Start your morning with breakfast at the hotel, then hop onto a high-speed speedboat heading across azure waters to Coral Island (Koh Larn). Relax on powdery white beaches, swim in turquoise waters, or indulge in thrilling optional water activities like parasailing, jet skiing, banana boat rides, and undersea walking. Enjoy a sumptuous beachside lunch. In the afternoon, return to Pattaya hotel to unwind or explore the local beachfront markets at your leisure. Relish a delightful dinner and enjoy an overnight stay in Pattaya. (All meals included)",
+  // },
+  // {
+  // day: "Day 03",
+  // title: "Pattaya City Tour (Big Buddha & Gems Gallery) & Floating Market with Boat Ride 🛶",
+  // image: te3,
+  // description:
+  // "Fuel up with breakfast at the hotel and set out on a guided Pattaya City Tour. Visit the revered Big Buddha Temple (Wat Phra Yai) situated atop Pratumnak Hill, offering spiritual blessings and panoramic coastal views of Pattaya Bay. Next, stop by the world-famous Gems Gallery to see master craftsmen shaping precious stones. Continue to the bustling Pattaya Floating Market showcasing authentic Thai riverside culture across four cultural regions, with your entry ticket and traditional rowing boat ride included. Savor an included lunch and dinner, followed by an overnight stay in Pattaya. (All meals included)",
+  // },
+  // {
+  // day: "Day 04",
+  // title: "Pattaya to Bangkok Enroute Temple Tour & Chao Phraya Dinner Cruise 🚢",
+  // image: te4,
+  // description:
+  // "Enjoy breakfast and check out from your Pattaya hotel as you journey towards the vibrant capital city of Bangkok in comfortable AC transport. Enroute, experience a guided temple tour visiting the celebrated Golden Buddha Temple (Wat Traimit) housing a 5.5-ton solid gold statue, and the magnificent Marble Temple (Wat Benchamabophit) crafted from white Italian Carrara marble. Enjoy an included lunch and check in to your Bangkok hotel. As dusk settles, transfer to the pier for a luxury Chao Phraya River Dinner Cruise. Glide past brilliantly illuminated riverside landmarks while savoring an international buffet dinner accompanied by live musical performances. Transfer back for an overnight stay in Bangkok. (All meals included)",
+  // },
+  // {
+  // day: "Day 05",
+  // title: "Bangkok to Phuket Flight Transfer & Leisure Day ✈️",
+  // image: ttMain,
+  // description:
+  // "After breakfast at your Bangkok hotel, check out and board your private transfer to Bangkok Airport for your domestic flight to Phuket. Arrive at Phuket International Airport, where our Travelbees representative warmly receives you and transfers you to your hotel. Complete check-in formalities and spend the remainder of the day at leisure — unwind by the resort swimming pool, stroll along Patong Beach, or explore vibrant local evening markets and seaside restaurants. Enjoy a delightful dinner and an overnight stay in Phuket. (All meals included)",
+  // },
+  // {
+  // day: "Day 06",
+  // title: "Full-Day Phi Phi Islands & Maya Bay by Speedboat with Lunch 🏝️",
+  // image: tt1,
+  // description:
+  // "Start your morning with breakfast before boarding a high-speed speedboat for a full-day adventure across the world-renowned Phi Phi archipelago. Cruise into legendary Maya Bay (famed from 'The Beach'), swim in the emerald waters of Pileh Lagoon, pass the mysterious Viking Cave, and see wild monkeys at Monkey Beach. Savor a delicious international buffet lunch on Phi Phi Don, followed by incredible snorkeling sessions in crystal-clear waters teeming with tropical marine life. Cruise back to Phuket in the late afternoon for a farewell dinner and overnight stay in Phuket. (All meals included)",
+  // },
+  // {
+  // day: "Day 07",
+  // title: "Phuket to Krabi with Enroute Phuket Old Town City Tour 🏛️",
+  // image: tt2,
+  // description:
+  // "Enjoy breakfast and check out from your Phuket hotel as you begin your transfer towards Krabi. Enroute, experience a guided city tour covering historic Phuket Old Town. Walk through the charming Sino-Portuguese architecture, trendy cafés, and vibrant street murals, stopping at scenic island viewpoints overlooking Phuket's coastline. Continue your picturesque overland journey to Krabi. Check in to your hotel and spend the evening relaxing by the tranquil Ao Nang beachfront or shopping at night markets. Savor a delicious dinner and enjoy an overnight stay in Krabi. (All meals included)",
+  // },
+  // {
+  // day: "Day 08",
+  // title: "Krabi 4-Island Tour by Speedboat with Beach Lunch 🌊",
+  // image: tt3,
+  // description:
+  // "After breakfast at the hotel, embark on Krabi's famous 4-Island Tour by speedboat. Visit Chicken Island (Koh Gai) with its unique rock formation, walk across the stunning natural sandbar connecting Tup and Mor Islands at low tide, and relax on the powdery white beaches of Koh Poda. Explore the sacred Phra Nang Cave Beach framed by towering limestone cliffs. Enjoy an included beachside lunch, with plenty of time for swimming and snorkeling over colorful coral reefs. Return to your hotel for dinner and an overnight stay in Krabi. (All meals included)",
+  // },
+  // {
+  // day: "Day 09",
+  // title: "Krabi / Phuket Airport Departure 🛫",
+  // image: tt4,
+  // description:
+  // "Enjoy a leisurely breakfast at your resort and complete check-out formalities. Depending on your flight schedule, spend your last hours doing some last-minute souvenir shopping or taking a final dip in the sea. Board your private air-conditioned transfer to Krabi / Phuket International Airport for your flight back home, carrying unforgettable memories of your grand Thailand journey! (Breakfast included)",
+  // },
+  // ],
+  // inclusions: [
+  // "International round-trip airfare (Ex-Bengaluru / India)",
+  // "Domestic airfare from Bangkok to Phuket (with checked baggage allowance)",
+  // "8 nights accommodation in handpicked 3/4 Star Hotels (3N Pattaya + 1N Bangkok + 2N Phuket + 2N Krabi)",
+  // "All meals included: Daily breakfasts, lunches, and dinners as per itinerary",
+  // "Bangkok (BKK) Airport pickup and Krabi / Phuket Airport departure transfer in private AC vehicle",
+  // "Enroute Tiger Topia visit with entry ticket included",
+  // "Coral Island tour by high-speed speedboat with beach lunch",
+  // "Evening Alcazar Cabaret Show with private transfers and entry ticket",
+  // "Pattaya City Tour: Big Buddha Temple & world-famous Gems Gallery visit",
+  // "Pattaya Floating Market visit with entry ticket and traditional rowing boat ride",
+  // "Bangkok Temple Tour: Golden Buddha (Wat Traimit) & Marble Buddha (Wat Benchamabophit)",
+  // "Chao Phraya River luxury dinner cruise with private transfer, international buffet & live music",
+  // "Full-day Phi Phi Islands & Maya Bay tour by speedboat with buffet lunch & snorkeling equipment",
+  // "Phuket to Krabi inter-city transfer with enroute Phuket Old Town half-day city tour",
+  // "Full-day Krabi 4 Islands tour by speedboat with beach lunch and snorkeling gear",
+  // "All inter-city & sightseeing transfers between destinations in comfortable AC vehicles",
+  // "English-speaking tour guide & round-the-clock local coordinator assistance throughout",
+  // ],
+  // exclusions: [
+  // "National Park entrance fees for Phi Phi and Krabi islands (payable directly on site, per Thai regulation)",
+  // "Optional water sports at Coral Island & Phi Phi (parasailing, scuba diving, undersea walking)",
+  // "GST – 5% government service tax",
+  // "TCS – 2% (refundable tax credit)",
+  // "Travel and medical insurance",
+  // "Personal expenses, laundry, tips, and minibar charges",
+  // "Early check-in and late check-out charges at hotels",
+  // ],
+  // hotels: [
+  // { city: "Pattaya", stay: "3/4 Star Hotels", nights: "3 nights" },
+  // { city: "Bangkok", stay: "3/4 Star Hotels", nights: "1 night" },
+  // { city: "Phuket", stay: "3/4 Star Hotels", nights: "2 nights" },
+  // { city: "Krabi", stay: "3/4 Star Hotels", nights: "2 nights" },
+  // ],
+  // experiences: [
+  // "Tiger Topia encounters and VIP seats at the world-renowned Alcazar Cabaret",
+  // "Speedboating to Coral Island and cruising the Pattaya Floating Market",
+  // "Golden & Marble Buddha temples and luxury candlelit Chao Phraya dinner cruise",
+  // "Cruising into Maya Bay and swimming in the emerald waters of Pileh Lagoon",
+  // "Heritage walking tour through Sino-Portuguese Phuket Old Town",
+  // "Walking the Tup Island sandbar and swimming at Krabi's 4 iconic islands",
+  // ],
+  // importantInfo: [
+  // "Passport must have a minimum validity of 6 months from the date of departure with at least 2 blank pages.",
+  // "Thailand offers visa exemption / visa on arrival for Indian passport holders — our team assists with all entry requirements.",
+  // "Dress code for Bangkok temples: shoulders and knees must be respectfully covered.",
+  // "National park fees for Phi Phi and Krabi islands are collected in cash on site by Thai authorities.",
+  // "Carry swimwear, dry clothes, waterproof phone pouch, sunscreen, and beach towels for island-hopping days.",
+  // ],
+  // cancellation: [
+  // "30+ days before departure: 20% of trip cost retained",
+  // "15–29 days before departure: 50% of trip cost retained",
+  // "Within 14 days: non-refundable",
+  // "Flight tickets and show entry vouchers are non-refundable once issued.",
+  // ],
+  // faqs: [
+  // { q: "Are Indian vegetarian and Jain meals available throughout this tour?", a: "Yes, Indian meals (both vegetarian and non-vegetarian) are pre-arranged for lunches and dinners across Pattaya, Bangkok, Phuket, and Krabi, including on the Chao Phraya cruise and island excursions." },
+  // { q: "How do we travel between Bangkok, Phuket, and Krabi?", a: "The transfer from Bangkok to Phuket is via a short domestic flight (approx. 1 hour 20 minutes), while the transfer from Phuket to Krabi is a scenic overland drive (approx. 2.5 to 3 hours) with our guided Phuket Old Town city tour enroute." },
+  // { q: "Is this package suitable for families with children and senior citizens?", a: "Yes! With private air-conditioned vehicles, comfortable 3/4 star accommodations, all meals pre-arranged, and a well-balanced pace, it is our most popular comprehensive Thailand family holiday." },
+  // { q: "Can we add extra nights or customize the stay?", a: "Absolutely. We can easily adjust the number of nights in Phuket, Krabi, or Bangkok based on your preferences." },
+  // ],
+  // featured: true,
+  // },
+
   {
     slug: "andaman-escape",
     name: "Andaman Escape",
@@ -488,8 +743,8 @@ export const packages: TravelPackage[] = [
       "Personal expenses",
     ],
     hotels: [
-      { city: "Port Blair", stay: "4★ hotel near the bay", nights: "2 nights" },
-      { city: "Havelock", stay: "Beach resort near Radhanagar", nights: "2 nights" },
+      { city: "Port Blair", stay: "3/4 Star Hotels", nights: "2 nights" },
+      { city: "Havelock", stay: "3/4 Star Hotels", nights: "2 nights" },
     ],
     experiences: [
       "Glass-bottom boat ride",
@@ -768,13 +1023,15 @@ export const packages: TravelPackage[] = [
     ],
     exclusions: [
       "Indonesia Visa on Arrival (approx. 500,000 IDR / ~₹2,700, payable at airport)",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
       "Meals other than specified in the itinerary",
       "Optional visit entry to GWK Cultural Park",
       "Personal expenses, optional tours, camera fees, laundry, and tips",
       "Travel and medical insurance",
     ],
     hotels: [
-      { city: "Kuta / South Bali", stay: "4★ Resort / Hotel (Twin Sharing)", nights: "5 nights" },
+      { city: "Kuta / South Bali", stay: "3/4 Star Hotels", nights: "5 nights" },
     ],
     experiences: [
       "Tandem parasailing, banana boat & jet ski thrills at Tanjung Benoa",
@@ -847,7 +1104,7 @@ export const packages: TravelPackage[] = [
       "All airport and attraction transfers in AC vehicles",
     ],
     exclusions: ["International airfare", "Singapore e-visa fee", "Meals other than breakfast"],
-    hotels: [{ city: "Singapore", stay: "4★ hotel, Orchard / Bugis", nights: "4 nights" }],
+    hotels: [{ city: "Singapore", stay: "3/4 Star Hotels", nights: "4 nights" }],
     experiences: ["Supertree night light show", "Universal Studios rides", "Jewel Changi Rain Vortex"],
     importantInfo: ["Singapore requires an e-visa prior to departure; our team assists with the documentation."],
     cancellation: ["30+ days: 20% retained", "15–29 days: 50% retained", "Under 14 days: non-refundable"],
@@ -872,8 +1129,8 @@ export const packages: TravelPackage[] = [
     originalPrice: 80000,
     priceLabel: "₹74,999",
     originalPriceLabel: "₹80,000",
-    imageId: 19664340,
-    galleryIds: [20501201, 14074141],
+    imageId: dubaiImg,
+    galleryIds: [17645589, 28350360, 12565188, 4857556, 20492224],
     tagline: "Dune bashing, Burj Khalifa heights & marina cruises",
     description:
       "Ascend the iconic Burj Khalifa, cruise Dubai Marina on a luxury dhow, and experience high-adrenaline 4x4 desert dune bashing with barbecue dinner.",
@@ -886,11 +1143,36 @@ export const packages: TravelPackage[] = [
       "Half-day Dubai city tour covering Dubai Frame, Palm Jumeirah & Gold Souk",
     ],
     itinerary: [
-      { day: "Day 01", title: "Arrive Dubai & Marina Dhow Cruise", description: "Arrival, private luxury transfer to hotel, and an evening cruise along Dubai Marina with dinner." },
-      { day: "Day 02", title: "City Tour & Burj Khalifa", description: "Half-day guided city sightseeing, Dubai Mall visit, Dubai Fountain show, and Burj Khalifa 124th floor." },
-      { day: "Day 03", title: "Desert Safari Extravaganza", description: "Morning at leisure; afternoon desert safari with dune bashing, quad biking options, and Bedouin camp dinner." },
-      { day: "Day 04", title: "Miracle Garden / Global Village", description: "Explore the floral wonder of Dubai Miracle Garden and cultural pavilions at Global Village." },
-      { day: "Day 05", title: "Gold Souk & Departure", description: "Last-minute duty-free shopping at Meena Bazaar or Dubai Gold Souk, and transfer to airport." },
+      {
+        day: "Day 01",
+        title: "Arrive Dubai & Marina Dhow Cruise",
+        image: 28350360,
+        description: "Arrival, private luxury transfer to hotel, and an evening cruise along Dubai Marina with dinner.",
+      },
+      {
+        day: "Day 02",
+        title: "City Tour & Burj Khalifa",
+        image: 17645589,
+        description: "Half-day guided city sightseeing, Dubai Mall visit, Dubai Fountain show, and Burj Khalifa 124th floor.",
+      },
+      {
+        day: "Day 03",
+        title: "Desert Safari Extravaganza",
+        image: 12565188,
+        description: "Morning at leisure; afternoon desert safari with dune bashing, quad biking options, and Bedouin camp dinner.",
+      },
+      {
+        day: "Day 04",
+        title: "Miracle Garden / Global Village",
+        image: 20492224,
+        description: "Explore the floral wonder of Dubai Miracle Garden and cultural pavilions at Global Village.",
+      },
+      {
+        day: "Day 05",
+        title: "Gold Souk & Departure",
+        image: 4857556,
+        description: "Last-minute duty-free shopping at Meena Bazaar or Dubai Gold Souk, and transfer to airport.",
+      },
     ],
     inclusions: [
       "4 nights in a 4★ hotel with daily breakfast",
@@ -900,7 +1182,7 @@ export const packages: TravelPackage[] = [
       "Return private airport transfers and guided sightseeing",
     ],
     exclusions: ["International airfare", "UAE tourist visa fees", "Tourism Dirham fee paid at hotel"],
-    hotels: [{ city: "Dubai", stay: "4★ hotel in Bur Dubai / Al Barsha", nights: "4 nights" }],
+    hotels: [{ city: "Dubai", stay: "3/4 Star Hotels", nights: "4 nights" }],
     experiences: ["Sunset dune bashing", "Burj Khalifa view", "Marina dhow dinner"],
     importantInfo: ["UAE visa is an e-visa processed in 3–4 working days."],
     cancellation: ["30+ days: 20% retained", "15–29 days: 50% retained", "Under 14 days: non-refundable"],
@@ -1147,11 +1429,11 @@ export const packages: TravelPackage[] = [
       "Tips and gratuities for driver and tour guide",
     ],
     hotels: [
-      { city: "Kuala Lumpur", stay: "4★ hotel, Bukit Bintang / City Centre", nights: "3 nights" },
+      { city: "Kuala Lumpur", stay: "3/4 Star Hotels", nights: "3 nights" },
     ],
     experiences: [
       "Observation deck view from KL Tower",
-      "2-way cable car ride across the rainforest to Genting Highlands",
+      "2-way cable car ride across the rainforest to Genting Highlantifds",
       "Climbing the 272 rainbow steps of Batu Caves",
       "Tasting Malaysian chocolates and local street delicacies",
     ],

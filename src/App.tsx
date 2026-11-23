@@ -7,6 +7,7 @@ import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
 import { EnquiryForm } from "./components/EnquiryForm";
 import { SearchOverlay } from "./components/SearchOverlay";
+import { OpeningAnimation } from "./components/OpeningAnimation";
 import { Home } from "./pages/Home";
 import { PackagePage } from "./pages/PackagePage";
 import { DestinationPage } from "./pages/DestinationPage";
@@ -49,6 +50,7 @@ function Routes() {
 export default function App() {
   return (
     <AppProvider>
+      <OpeningAnimation />
       <div className="flex min-h-screen flex-col bg-cream">
         <Navbar />
         <main id="main" className="flex-1">

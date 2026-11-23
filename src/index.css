@@ -154,6 +154,82 @@
   }
 }
 
+/* Opening logo splash animation */
+@keyframes logo-entrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.62) translateY(22px);
+    filter: blur(10px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.05) translateY(-2px);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: blur(0px);
+  }
+}
+
+@keyframes title-entrance {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+    letter-spacing: 0.1em;
+  }
+  40% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0.18em;
+  }
+}
+
+@keyframes subtitle-entrance {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes line-expand {
+  0% {
+    width: 0px;
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    width: 128px;
+    opacity: 1;
+  }
+}
+
+.animate-logo-entrance {
+  animation: logo-entrance 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-title-entrance {
+  animation: title-entrance 0.8s 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-subtitle-entrance {
+  animation: subtitle-entrance 0.8s 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-line-expand {
+  animation: line-expand 0.9s 0.45s ease-out both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -174,17 +250,17 @@
 @media print {
   @page {
     size: A4 portrait;
-    margin: 0; /* Removes browser-injected margins containing localhost URL, page numbers, and dates */
+    margin: 0;
   }
 
   html,
   body {
     background-color: #ffffff !important;
-    color: #0f172a !important;
-    font-size: 11pt !important;
-    line-height: 1.4 !important;
+    color: #000000 !important;
+    font-size: 10pt !important;
+    line-height: 1.35 !important;
     margin: 0 !important;
-    padding: 18mm 14mm 24mm 14mm !important; /* Generous breathing room on top and bottom */
+    padding: 0 !important;
     box-sizing: border-box !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
@@ -207,57 +283,53 @@
     display: flex !important;
   }
 
-  /* Reset dark container styling for clean print background */
-  .bg-ink-950,
-  .bg-ink-900,
-  .bg-black {
+  /* Complete border styling for all printable quotation elements */
+  .printable-quotation table {
+    border-collapse: collapse !important;
+    border: 1.5px solid #000000 !important;
+    width: 100% !important;
+  }
+
+  .printable-quotation th,
+  .printable-quotation td {
+    border: 1px solid #000000 !important;
+  }
+
+  /* Full border of A4 size on every page */
+  .print-page {
+    box-sizing: border-box !important;
+    width: 210mm !important;
+    height: 296mm !important;
+    max-height: 296mm !important;
+    padding: 7mm 9mm !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    overflow: hidden !important;
     background: #ffffff !important;
-    color: #0f172a !important;
   }
 
-  .text-white,
-  .text-cream,
-  .text-cream\/90,
-  .text-cream\/80,
-  .text-cream\/75,
-  .text-cream\/70,
-  .text-cream\/60,
-  .text-cream\/50 {
-    color: #1e293b !important;
+  .print-page-border {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    height: 100% !important;
+    border: 1.5px solid #000000 !important;
+    padding: 6mm 8mm !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
   }
 
-  .text-gold-400,
-  .text-gold-300 {
-    color: #b45309 !important;
-    font-weight: 600 !important;
+  .print-page:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
   }
 
-  .bg-white\/\[0\.04\],
-  .bg-white\/\[0\.03\],
-  .bg-white\/\[0\.02\] {
-    background: #f8fafc !important;
-    border: 1px solid #e2e8f0 !important;
-  }
-
-  .border-white\/10,
-  .border-white\/5 {
-    border-color: #cbd5e1 !important;
-  }
-
-  /* Prevent itinerary day blocks and sections from breaking awkwardly */
-  .rounded-2xl {
-    break-inside: avoid;
-    page-break-inside: avoid;
-    margin-bottom: 12px !important;
-  }
-
-  .bg-emerald-950\/20 {
-    background: #f0fdf4 !important;
-    border-color: #86efac !important;
-  }
-
-  .bg-rose-950\/20 {
-    background: #fff1f2 !important;
-    border-color: #fecdd3 !important;
+  tr,
+  .break-inside-avoid,
+  .page-break-inside-avoid {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
   }
 }

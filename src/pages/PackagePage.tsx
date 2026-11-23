@@ -1,5 +1,5 @@
 import { useState } from "react";
-import logo from "../assets/logo.png";
+import { PrintableItinerary } from "../components/PrintableItinerary";
 import { getPackage, packages } from "../data/packages";
 import { site } from "../data/site";
 import { useApp } from "../lib/app-context";
@@ -138,101 +138,10 @@ export function PackagePage({ slug }: { slug: string }) {
   ];
 
   return (
-    <div className="bg-ink-950 text-cream min-h-screen pb-24 lg:pb-16 print:bg-white print:text-ink-950 print:pb-0">
-      {/* Official Printable Itinerary Header (Visible ONLY on print / download) */}
-      <div className="hidden print:block border-b-2 border-gold-600 pb-5 mb-6 text-ink-950 pt-2">
-        <div className="flex items-center justify-between gap-6">
-          {/* Left side: TravelBees Logo & Branding */}
-          <div className="flex items-center gap-4">
-            <img
-              src={logo}
-              alt="Travelbees Logo"
-              className="h-16 w-auto object-contain"
-            />
-            <div>
-              <div className="text-2xl font-black tracking-tight text-ink-950 flex items-center gap-1.5 leading-none">
-                <span>TRAVEL</span>
-                <span className="text-amber-600">BEES</span>
-              </div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-600 mt-1">
-                Tours · Holidays · Experiences
-              </p>
-              <p className="text-[11px] text-slate-500 font-medium mt-0.5">
-                Curated International &amp; Domestic Journeys
-              </p>
-            </div>
-          </div>
-
-          {/* Right side: Contact Details with Logos / Icons */}
-          <div className="flex flex-col items-end text-xs text-ink-900 leading-normal shrink-0 space-y-1.5">
-            <div className="flex items-center gap-1.5 font-semibold text-ink-950 text-[13px]">
-              <span className="flex items-center gap-1 text-emerald-600">
-                <Icon name="whatsapp" className="w-3.5 h-3.5" />
-                <Icon name="phone" className="w-3 h-3 text-ink-700" />
-              </span>
-              <span>{site.phone}</span>
-            </div>
-
-            <div className="flex items-center gap-1.5 text-ink-700 text-xs">
-              <Icon name="mail" className="w-3.5 h-3.5 text-amber-700" />
-              <span>{site.email}</span>
-            </div>
-
-            <div className="flex items-center gap-1.5 text-ink-700 text-xs">
-              <Icon name="globe" className="w-3.5 h-3.5 text-amber-700" />
-              <span>travelbees.in</span>
-            </div>
-
-            <div className="flex items-center gap-1.5 text-slate-500 text-[11px]">
-              <Icon name="pin" className="w-3 h-3 text-slate-400" />
-              <span>Bengaluru, Karnataka, India</span>
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-5 rounded-xl border border-slate-300 bg-slate-50 p-4">
-          <div className="flex items-baseline justify-between gap-4">
-            <div>
-              <h1 className="text-2xl font-black text-ink-950">{pkg.name}</h1>
-              <p className="text-xs text-ink-700 mt-0.5">{pkg.tagline}</p>
-            </div>
-            <div className="text-right shrink-0">
-              <span className="text-xs font-bold uppercase tracking-wider text-slate-500 block">Package Cost</span>
-              <div className="flex items-baseline gap-1.5 justify-end">
-                <span className="text-2xl font-black text-amber-700">{pkg.priceLabel}</span>
-                {pkg.originalPriceLabel && (
-                  <span className="text-sm font-semibold text-slate-400 line-through decoration-rose-500/80">
-                    {pkg.originalPriceLabel}
-                  </span>
-                )}
-              </div>
-              <span className="text-[11px] text-slate-500 block">per person on twin sharing</span>
-            </div>
-          </div>
-
-          <div className="mt-4 grid grid-cols-4 gap-2 border-t border-slate-200 pt-3 text-xs">
-            <div>
-              <span className="text-slate-500 font-semibold uppercase text-[10px] block">Duration</span>
-              <span className="font-bold text-ink-900">{pkg.duration}</span>
-            </div>
-            <div>
-              <span className="text-slate-500 font-semibold uppercase text-[10px] block">Destination</span>
-              <span className="font-bold text-ink-900">{pkg.destination}</span>
-            </div>
-            <div>
-              <span className="text-slate-500 font-semibold uppercase text-[10px] block">Departure</span>
-              <span className="font-bold text-ink-900">{pkg.startingCity}</span>
-            </div>
-            <div>
-              <span className="text-slate-500 font-semibold uppercase text-[10px] block">Meal Plan</span>
-              <span className="font-bold text-ink-900">{pkg.mealPlan || (isGroupTour ? "All Meals Included" : "Breakfast Included")}</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Top Bar with Back Button */}
-      <div className="mx-auto max-w-7xl px-4 pt-28 pb-3 sm:px-6 sm:pt-32 flex justify-between items-center print:hidden">
+    <>
+      <div className="print:hidden bg-ink-950 text-cream min-h-screen pb-24 lg:pb-16">
+        {/* Top Bar with Back Button */}
+        <div className="mx-auto max-w-7xl px-4 pt-28 pb-3 sm:px-6 sm:pt-32 flex justify-between items-center">
         <Link
           to="/group-departures"
           className="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 text-sm font-medium transition-colors"
@@ -748,29 +657,8 @@ export function PackagePage({ slug }: { slug: string }) {
         </div>
       </div>
 
-      {/* Print-only footer */}
-      <div className="hidden print:block max-w-5xl mx-auto px-6 pt-6 pb-12 mt-12 mb-8 border-t-2 border-[#d4af37] text-center text-xs text-gray-700">
-        <p className="font-bold text-sm text-gray-950">{site.name} — Handcrafted Experiences &amp; Group Tours</p>
-        <div className="flex items-center justify-center gap-4 mt-1.5 text-xs text-gray-600">
-          <span className="inline-flex items-center gap-1">
-            <Icon name="phone" className="w-3 h-3 text-amber-700" /> {site.phone}
-          </span>
-          <span>•</span>
-          <span className="inline-flex items-center gap-1">
-            <Icon name="mail" className="w-3 h-3 text-amber-700" /> {site.email}
-          </span>
-          <span>•</span>
-          <span className="inline-flex items-center gap-1">
-            <Icon name="globe" className="w-3 h-3 text-amber-700" /> travelbees.in
-          </span>
-        </div>
-        <p className="text-[11px] text-gray-500 mt-2">
-          This itinerary is exclusively prepared for {pkg.name}. Rates and itinerary components are subject to reconfirmation at booking time.
-        </p>
-      </div>
-
       {/* Related Packages Carousel */}
-      <section className="border-t border-white/10 py-16 sm:py-20 bg-ink-950 print:hidden">
+      <section className="border-t border-white/10 py-16 sm:py-20 bg-ink-950">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex items-center justify-between mb-8">
             <div>
@@ -798,7 +686,7 @@ export function PackagePage({ slug }: { slug: string }) {
       </section>
 
       {/* Mobile Sticky Bottom CTA */}
-      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-2.5 border-t border-white/10 bg-ink-950/95 px-4 py-3 backdrop-blur-xl lg:hidden print:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-2.5 border-t border-white/10 bg-ink-950/95 px-4 py-3 backdrop-blur-xl lg:hidden">
         <div className="flex-1">
           <span className="block text-[10px] uppercase tracking-wider text-cream/50 font-semibold">
             Price
@@ -834,6 +722,10 @@ export function PackagePage({ slug }: { slug: string }) {
           <Icon name="whatsapp" className="h-5 w-5" />
         </a>
       </div>
-    </div>
+      </div>
+
+      {/* Official Printable Quotation & Itinerary Document (Active on Print / Download) */}
+      <PrintableItinerary pkg={pkg} />
+    </>
   );
 }
