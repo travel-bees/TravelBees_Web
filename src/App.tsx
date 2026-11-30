@@ -15,6 +15,7 @@ import { DestinationPage } from "./pages/DestinationPage";
 import { AboutPage } from "./pages/AboutPage";
 import { BlogListPage, BlogPostPage } from "./pages/BlogPages";
 import { LegalPage, NotFoundPage } from "./pages/LegalPage";
+import { GenerateItineraryPage } from "./pages/GenerateItineraryPage";
 
 function Routes() {
   const route = useRoute();
@@ -38,6 +39,7 @@ function Routes() {
     window.scrollTo({ top: 0 });
   }, [route.path, route.anchor, first]);
 
+  if (first === "generate-itinerary") return <GenerateItineraryPage />;
   if (segments.length === 0 || isHomeSection(first)) return <Home />;
   if (first === "about") return <AboutPage />;
   if (first === "blog") return segments[1] ? <BlogPostPage slug={segments[1]} /> : <BlogListPage />;
@@ -49,6 +51,9 @@ function Routes() {
 }
 
 export default function App() {
+  const route = useRoute();
+  const isGenerator = route.path.replace(/^\//, "").startsWith("generate-itinerary");
+
   useEffect(() => {
     // Ensure the browser tab favicon always displays the header logo across all routes
     const iconLinks = document.querySelectorAll<HTMLLinkElement>("link[rel*='icon']");
@@ -67,16 +72,16 @@ export default function App() {
 
   return (
     <AppProvider>
-      <OpeningAnimation />
-      <div className="flex min-h-screen flex-col bg-cream">
+      {!isGenerator && <OpeningAnimation />}
+      <div className={`flex min-h-screen flex-col ${isGenerator ? "bg-[#070e1b]" : "bg-cream"}`}>
         <Navbar />
         <main id="main" className="flex-1">
           <Routes />
         </main>
-        <Footer />
+        {!isGenerator && <Footer />}
       </div>
-      <WhatsAppButton />
-      <EnquiryForm />
+      {!isGenerator && <WhatsAppButton />}
+      {!isGenerator && <EnquiryForm />}
       <SearchOverlay />
     </AppProvider>
   );

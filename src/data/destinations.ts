@@ -62,7 +62,7 @@ export const internationalDestinations: Destination[] = [
     region: "International",
     bestTime: "Nov – Mar",
     idealFor: "Families, shopping trips, luxury",
-    startingPrice: 74999,
+    startingPrice: 110000,
     blurb:
       "Desert dunes at golden hour, the world's tallest tower and malls that are attractions in themselves. A short flight and a big-change-of-scene holiday.",
     highlights: ["Desert safari & dune drive", "Burj Khalifa observatory", "Old Dubai souks"],
@@ -101,7 +101,7 @@ export const internationalDestinations: Destination[] = [
     region: "International",
     bestTime: "Oct – Apr",
     idealFor: "Backpackers, couples, food lovers",
-    startingPrice: 74999,
+    startingPrice: 110000,
     blurb:
       "Ha Long Bay at sunrise, Hoi An's lantern lanes and a bowl of pho for breakfast. Vietnam is the rare place that is both budget-friendly and genuinely spectacular.",
     highlights: ["Ha Long Bay cruise", "Hoi An ancient town", "Hanoi street food"],

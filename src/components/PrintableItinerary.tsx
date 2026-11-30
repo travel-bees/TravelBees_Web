@@ -3,9 +3,17 @@ import { departures } from "../data/departures";
 import { site } from "../data/site";
 import type { ItineraryDay, TravelPackage } from "../data/types";
 import { px } from "../lib/media";
+import { cn } from "../utils/cn";
 
-interface PrintableItineraryProps {
+export interface PrintableItineraryProps {
   pkg: TravelPackage;
+  customCheckIn?: string;
+  customCheckOut?: string;
+  customPax?: string;
+  customPrice?: string | number;
+  customPriceLabel?: string;
+  clientName?: string;
+  previewMode?: boolean;
 }
 
 function getOrdinal(n: number) {
@@ -64,12 +72,41 @@ function extractBullets(day: ItineraryDay): string[] {
   return sentences.length > 0 ? sentences : [day.description];
 }
 
-export function PrintableItinerary({ pkg }: PrintableItineraryProps) {
+export function PrintableItinerary({
+  pkg,
+  customCheckIn,
+  customCheckOut,
+  customPax,
+  customPrice,
+  customPriceLabel,
+  clientName,
+  previewMode = false,
+}: PrintableItineraryProps) {
   const isGroupTour =
     pkg.styles?.some((s) => s.toLowerCase().includes("group")) ||
     pkg.tripType?.toLowerCase().includes("group");
 
   const dates = getTripDates(pkg);
+
+  const effectiveCheckIn = customCheckIn || dates.checkIn;
+  const effectiveCheckOut = customCheckOut || dates.checkOut;
+  const effectivePax = customPax || (isGroupTour ? "GROUP DEPARTURE" : "MIN 2 PAX (TWIN SHARING)");
+  const effectivePriceLabel =
+    customPriceLabel ||
+    (customPrice != null && customPrice !== ""
+      ? typeof customPrice === "number"
+        ? `₹${customPrice.toLocaleString("en-IN")}`
+        : String(customPrice).startsWith("₹")
+        ? String(customPrice)
+        : `₹${customPrice}`
+      : pkg.priceLabel);
+
+  const numericPrice =
+    typeof customPrice === "number"
+      ? customPrice
+      : customPrice != null && customPrice !== ""
+      ? Number(String(customPrice).replace(/[^0-9]/g, "")) || pkg.price
+      : pkg.price;
 
   const destinationSummary =
     pkg.hotels && pkg.hotels.length > 0
@@ -87,7 +124,7 @@ export function PrintableItinerary({ pkg }: PrintableItineraryProps) {
       : pkg.name.toUpperCase();
 
   const gallery = [pkg.imageId, ...(pkg.galleryIds || [])];
-  const advanceAmount = pkg.price >= 60000 ? "30,000/-" : "25,000/-";
+  const advanceAmount = numericPrice >= 60000 ? "30,000/-" : "25,000/-";
 
   const days = pkg.itinerary;
 
@@ -174,7 +211,12 @@ export function PrintableItinerary({ pkg }: PrintableItineraryProps) {
   );
 
   return (
-    <div className="hidden print:block font-sans text-slate-950 bg-white printable-quotation text-[10pt] leading-normal">
+    <div
+      className={cn(
+        previewMode ? "block" : "hidden print:block",
+        "font-sans text-slate-950 bg-white printable-quotation text-[10pt] leading-normal",
+      )}
+    >
       {/* ==============================================================
           PAGE 1: Logo + Title + Basic Details + Hotels Table + Days 1-2
           ============================================================== */}
@@ -200,18 +242,22 @@ export function PrintableItinerary({ pkg }: PrintableItineraryProps) {
 
             {/* Basic Details List */}
             <div className="text-xs space-y-0.5 mb-2.5 text-slate-950">
+              {clientName && (
+                <div>
+                  <span className="font-bold">Quotation For:</span> {clientName}
+                </div>
+              )}
               <div>
                 <span className="font-bold">Destination:</span> {destinationSummary}
               </div>
               <div>
-                <span className="font-bold">Date of Check-in:</span> {dates.checkIn}
+                <span className="font-bold">Date of Check-in:</span> {effectiveCheckIn}
               </div>
               <div>
-                <span className="font-bold">Date of Check-out:</span> {dates.checkOut}
+                <span className="font-bold">Date of Check-out:</span> {effectiveCheckOut}
               </div>
               <div>
-                <span className="font-bold">No of Pax:</span>{" "}
-                {isGroupTour ? "GROUP DEPARTURE" : "MIN 2 PAX (TWIN SHARING)"}
+                <span className="font-bold">No of Pax:</span> {effectivePax}
               </div>
             </div>
 
@@ -238,7 +284,7 @@ export function PrintableItinerary({ pkg }: PrintableItineraryProps) {
                   <tr className="border-b border-black font-bold text-red-600">
                     <td className="border-r border-black py-1 px-3">Package Cost Per Person</td>
                     <td className="border-r border-black py-1 px-3 text-sm">
-                      {pkg.priceLabel}/- + 5% GST Per Person
+                      {effectivePriceLabel}/- + 5% GST Per Person
                     </td>
                     <td className="py-1 px-3 text-center">-</td>
                   </tr>

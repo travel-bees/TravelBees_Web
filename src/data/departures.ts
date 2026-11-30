@@ -3,6 +3,7 @@ import mmMain from "../images/Magical Malaysia/main.jpg";
 import teMain from "../images/Thailand Escape/main.jpg";
 import ttMain from "../images/Tropical Thailand/main.jpg";
 import vnMain from "../images/International/Vietnam.avif";
+import dubaiImg from "../images/International/Dubai.jpg";
 
 /**
  * Fixed-departure group tours.
@@ -10,6 +11,20 @@ import vnMain from "../images/International/Vietnam.avif";
  * never invent urgency that isn't there.
  */
 export const departures: GroupDeparture[] = [
+  {
+    id: "dxb-feb",
+    destination: "Dubai & Abu Dhabi Explorer",
+    country: "Dubai · Abu Dhabi",
+    departureDate: "12 February 2026",
+    month: "February",
+    duration: "5N / 6D",
+    price: 110000,
+    originalPrice: 120000,
+    tripType: "International",
+    badge: "All Inclusive",
+    imageId: dubaiImg,
+    packageSlug: "dubai-explorer",
+  },
   {
     id: "th-bp-jan",
     destination: "Thailand Getaway",

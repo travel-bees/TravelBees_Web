@@ -13,15 +13,28 @@ export function parseHash(hash: string): Route {
   return { path: raw.slice(0, idx) || "/", anchor: raw.slice(idx + 1) || null };
 }
 
+export function getCurrentRoute(): Route {
+  if (typeof window === "undefined") return { path: "/", anchor: null };
+  if (window.location.hash) {
+    return parseHash(window.location.hash);
+  }
+  if (window.location.pathname && window.location.pathname !== "/") {
+    return { path: window.location.pathname, anchor: null };
+  }
+  return { path: "/", anchor: null };
+}
+
 export function useRoute(): Route {
-  const [route, setRoute] = useState<Route>(() =>
-    parseHash(typeof window === "undefined" ? "" : window.location.hash),
-  );
+  const [route, setRoute] = useState<Route>(() => getCurrentRoute());
 
   useEffect(() => {
-    const onChange = () => setRoute(parseHash(window.location.hash));
+    const onChange = () => setRoute(getCurrentRoute());
     window.addEventListener("hashchange", onChange);
-    return () => window.removeEventListener("hashchange", onChange);
+    window.addEventListener("popstate", onChange);
+    return () => {
+      window.removeEventListener("hashchange", onChange);
+      window.removeEventListener("popstate", onChange);
+    };
   }, []);
 
   return route;

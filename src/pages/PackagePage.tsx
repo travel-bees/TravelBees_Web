@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { PrintableItinerary } from "../components/PrintableItinerary";
 import { getPackage, packages } from "../data/packages";
+import { departures } from "../data/departures";
 import { site } from "../data/site";
 import { useApp } from "../lib/app-context";
 import { px, pxSrcSet } from "../lib/media";
@@ -14,6 +15,7 @@ import { cn } from "../utils/cn";
 export function PackagePage({ slug }: { slug: string }) {
   const pkg = getPackage(slug);
   const { openEnquiry } = useApp();
+  const matchingDeparture = departures.find((d) => d.packageSlug === pkg?.slug);
 
   const isGroupTour =
     pkg?.styles?.some((s) => s.toLowerCase().includes("group")) ||
@@ -589,9 +591,21 @@ export function PackagePage({ slug }: { slug: string }) {
                   <Icon name="calendar" className="w-3.5 h-3.5 text-gold-400" />
                   Departure Dates
                 </span>
-                <p className="text-cream text-xs sm:text-sm font-medium">
-                  Multiple upcoming dates available or custom on request.
-                </p>
+                {matchingDeparture ? (
+                  <div>
+                    <span className="inline-flex items-center gap-2 text-gold-300 font-bold text-sm">
+                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                      {matchingDeparture.departureDate}
+                    </span>
+                    <p className="text-cream/60 text-xs mt-0.5">
+                      Fixed Group Departure ({matchingDeparture.duration}) · Custom dates on request
+                    </p>
+                  </div>
+                ) : (
+                  <p className="text-cream text-xs sm:text-sm font-medium">
+                    Multiple upcoming dates available or custom on request.
+                  </p>
+                )}
               </div>
 
               {/* Action Buttons */}
