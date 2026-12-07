@@ -6,6 +6,7 @@ import { Icon } from "./Icon";
 
 const badgeTone: Record<string, "gold" | "danger" | "light" | "emerald" | "amber"> = {
   "Limited Seats": "danger",
+  "Sold Out": "danger",
   "Early Bird": "emerald",
   "All Inclusive": "gold",
   Popular: "gold",

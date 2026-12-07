@@ -34,6 +34,8 @@ export interface TravelPackage {
   priceLabel: string;
   originalPrice?: number;
   originalPriceLabel?: string;
+  advancePayment?: number;
+  hideGst?: boolean;
   mealPlan?: string;
   imageId: number | string;
   galleryIds: (number | string)[];
@@ -76,7 +78,7 @@ export interface GroupDeparture {
   price: number;
   originalPrice?: number;
   tripType: "International" | "Domestic" | "Safari";
-  badge?: "Limited Seats" | "Early Bird" | "Popular" | "Trending";
+  badge?: "Limited Seats" | "Early Bird" | "Popular" | "Trending" | "Sold Out" | "All Inclusive";
   imageId: number | string;
   packageSlug?: string;
 }

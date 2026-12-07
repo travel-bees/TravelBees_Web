@@ -17,6 +17,9 @@ import tt1 from "../images/Tropical Thailand/1.jpg";
 import tt2 from "../images/Tropical Thailand/2.jpg";
 import tt3 from "../images/Tropical Thailand/3.jpg";
 import tt4 from "../images/Tropical Thailand/4.jpg";
+import thailandImg from "../images/International/Thailand.jfif";
+import tpWalkingStreet from "../images/Thailand Party/walking-street.jpg";
+import tpTigerTopia from "../images/Thailand Party/tiger-topia.jpg";
 
 import tbMain from "../images/Tropical Bali/main.jpg";
 import tb1 from "../images/Tropical Bali/1.jfif";
@@ -1129,6 +1132,7 @@ export const packages: TravelPackage[] = [
     originalPrice: 120000,
     priceLabel: "₹1,10,000",
     originalPriceLabel: "₹1,20,000",
+    advancePayment: 45000,
     imageId: dubaiImg,
     galleryIds: [17645589, 28350360, 12565188, 4857556, 20492224],
     tagline: "Burj Khalifa, Desert Safari, Abu Dhabi Grand Mosque & BAPS Temple",
@@ -1137,13 +1141,14 @@ export const packages: TravelPackage[] = [
     overview:
       "Experience the pinnacle of Arabian luxury and futuristic marvels on this 6-day all-inclusive tour. Sail along Dubai Creek on a traditional Dhow with dinner, crash across rolling red dunes in a 4x4 during an evening desert safari, stand atop the 124th floor of Burj Khalifa, discover the cultural splendour of Abu Dhabi including the Sheikh Zayed Grand Mosque and BAPS Hindu Temple, and immerse yourself in the floral wonders of Miracle Garden or cultural pavilions of Global Village — all with seamless private (PVT) transfers.",
     highlights: [
+      "Round-trip international flights included",
       "At The Top, Burj Khalifa (124th Floor Non-Prime Time) with Dubai Mall & Fountain Show",
       "Evening Desert Safari with BBQ Dinner by 4x4 Vehicle at Premium Camp (PVT)",
       "Creek Dhow Cruise Dinner with scenic views and transfers (PVT)",
       "Full-Day Abu Dhabi City Tour + Sheikh Zayed Grand Mosque + BAPS Hindu Temple + Ferrari World photo stop (PVT)",
       "Miracle Garden / Global Village with entry tickets and transfers",
       "All tours and airport transfers on Private (PVT) basis",
-      "All-inclusive package with meals, admissions, and 5 nights in 3★ / 4★ hotels",
+      "All-inclusive package with meals, admissions, and 5 nights in 4★ / 5★ hotels",
     ],
     itinerary: [
       {
@@ -1190,7 +1195,8 @@ export const packages: TravelPackage[] = [
       },
     ],
     inclusions: [
-      "5 nights accommodation in 3★ / 4★ hotels with daily breakfast",
+      "Round-trip international flights from Bengaluru / India",
+      "5 nights accommodation in 4★ / 5★ hotels with daily breakfast",
       "All-inclusive meal plan (Breakfast, Lunch & Dinner)",
       "Return Dubai International Airport transfers on Private (PVT) basis",
       "Creek Dhow Cruise with buffet dinner & private transfers",
@@ -1206,12 +1212,11 @@ export const packages: TravelPackage[] = [
       "UAE tourist visa assistance & travel insurance",
     ],
     exclusions: [
-      "International flight tickets (available upon request)",
       "Tourism Dirham fee (payable directly by guest at hotel check-in as per UAE law)",
       "Personal expenses (laundry, telephone calls, alcoholic drinks, extra snacks)",
       "Tips and porterage for guides and drivers",
     ],
-    hotels: [{ city: "Dubai", stay: "3/4 Star Hotels", nights: "5 nights" }],
+    hotels: [{ city: "Dubai", stay: "4/5 Star Hotels", nights: "5 nights" }],
     experiences: [
       "Burj Khalifa 124th floor non-prime view",
       "4x4 Desert Dune Bashing & BBQ dinner",
@@ -1520,6 +1525,149 @@ export const packages: TravelPackage[] = [
       {
         q: "What should we carry for Genting Highlands?",
         a: "Genting Highlands is situated in the mountains and is noticeably cooler than Kuala Lumpur. A light cardigan, sweater, or jacket is recommended.",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "thailand-getaway-feb",
+    name: "Thailand Explorer",
+    destination: "Thailand",
+    region: "International",
+    category: "International",
+    duration: "5N / 6D",
+    nights: 5,
+    tripType: "International · Group & Private",
+    styles: ["Group Tour", "Family", "Private", "All Inclusive"],
+    startingCity: "Bengaluru (BLR)",
+    bestTime: "03 – 08 Feb",
+    price: 64999,
+    priceLabel: "₹64,999",
+    originalPrice: 67999,
+    originalPriceLabel: "₹67,999",
+    mealPlan: "All Meals Included",
+    imageId: thailandImg,
+    galleryIds: [tpWalkingStreet, te1, te3, tpTigerTopia, te4, te2],
+    tagline: "Walking Street, Coral Island, Alcazar Show, Nong Nooch Village, Big Buddha, Tiger Topia, Chao Phraya Cruise, Safari World & Bangkok Temples",
+    description:
+      "Experience the best of Pattaya and Bangkok across 6 days (03 Feb – 08 Feb) — Walking Street, Coral Island with lunch, Alcazar Show, Nong Nooch Tropical Village & Big Buddha, Tiger Topia with tiger show & photo, Chao Phraya Dinner Cruise, Safari World & Marine Park, and Golden & Marble Buddha temples with all meals included.",
+    overview:
+      "A complete 5-night, 6-day Thailand getaway from 3rd Feb to 8th Feb covering Pattaya and Bangkok with all meals included. Enjoy Pattaya's lively Walking Street on arrival, a speedboat trip to Coral Island paired with the dazzling Alcazar Show, a cultural day at Nong Nooch Village and Big Buddha, an exciting Tiger Topia stop with tiger show and photo enroute to Bangkok followed by an evening Chao Phraya Dinner Cruise, a full-day wildlife adventure at Safari World & Marine Park, and Bangkok's revered Golden Buddha & Marble Buddha temples before your flight home.",
+    highlights: [
+      "Round-trip international flights included",
+      "5 nights in comfortable 3★ / 4★ hotels (3N Pattaya + 2N Bangkok)",
+      "All meals included: Daily breakfasts, lunches, and dinners as per itinerary",
+      "Pattaya Walking Street exploration at your convenience",
+      "Coral Island speedboat excursion with lunch & Alcazar Cabaret Show",
+      "Nong Nooch Village cultural park with lunch & Big Buddha (Wat Phra Yai)",
+      "Enroute Tiger Topia visit with tiger show & photo with tiger",
+      "Evening Chao Phraya River Dinner Cruise in Bangkok with buffet dinner & live entertainment",
+      "Full-day Safari World & Marine Park adventure with lunch",
+      "Golden Buddha & Marble Buddha temples (or last-minute shopping) on departure day",
+      "All airport, inter-city & sightseeing transfers in private AC vehicle",
+    ],
+    itinerary: [
+      {
+        day: "Day 01 (03 Feb)",
+        title: "Land in Bangkok (BKK) ➡️ Pattaya & Walking Street 🌃",
+        image: tpWalkingStreet,
+        description:
+          "Arrive at Bangkok (BKK) Airport and meet your transfer to Pattaya. Check in to your hotel and relax. In the evening, enjoy Pattaya's famous Walking Street at your convenience with its vibrant nightlife, street food, and entertainment.",
+        meals: "Dinner",
+      },
+      {
+        day: "Day 02 (04 Feb)",
+        title: "Coral Island with Lunch & Alcazar Show 🏝️🎭",
+        image: te1,
+        description:
+          "Enjoy breakfast at the hotel, then set off by speedboat to Coral Island (Koh Larn) for white-sand beaches, swimming, and optional water sports, followed by lunch. In the evening, witness the dazzling Alcazar Cabaret Show and finish the day with dinner.",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 03 (05 Feb)",
+        title: "Nong Nooch Village with Lunch & Big Buddha 🌺🛕",
+        image: te3,
+        description:
+          "After breakfast at the hotel, visit the sprawling Nong Nooch Tropical Village for landscaped gardens, cultural shows, and lunch. Later, head up to the iconic Big Buddha Temple (Wat Phra Yai) for panoramic coastal views, and finish the evening with dinner.",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 04 (06 Feb)",
+        title: "Pattaya to Bangkok ➡️ Enroute Tiger Topia & Chao Phraya Dinner Cruise 🐯🛳️",
+        image: tpTigerTopia,
+        description:
+          "Have breakfast at the hotel and check out for your drive to Bangkok. Enroute, stop at Tiger Topia to watch the exciting tiger show and capture a memorable photo with a tiger. Continue to Bangkok and check in to your hotel. In the evening, transfer to the pier for a luxury Chao Phraya Dinner Cruise—glide past illuminated riverside temples and skyscrapers while enjoying a buffet dinner and live entertainment.",
+        meals: "Breakfast, Lunch & Dinner Cruise",
+      },
+      {
+        day: "Day 05 (07 Feb)",
+        title: "Safari World & Marine Park with Lunch & Evening Relax 🦁🐬",
+        image: te4,
+        description:
+          "After breakfast at the hotel, spend an action-packed day at Safari World & Marine Park—enjoy the open safari drive, dolphin and marine shows, and an included buffet lunch. Spend the evening relaxing at leisure and finish with dinner.",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 06 (08 Feb)",
+        title: "Golden Buddha & Marble Buddha ➡️ Lunch & Airport Drop 🛕✈️",
+        image: te2,
+        description:
+          "Enjoy breakfast at the hotel and complete check-out. Visit Bangkok's celebrated Golden Buddha (Wat Traimit) and Marble Buddha (Wat Benchamabophit) temples—or opt for last-minute shopping. Finish with a farewell lunch before your transfer drops you off at Bangkok (BKK) Airport for your flight home.",
+        meals: "Breakfast & Lunch",
+      },
+    ],
+    inclusions: [
+      "Round-trip international airfare (Bengaluru / India)",
+      "5 nights accommodation in 3★ / 4★ hotels (3N Pattaya + 2N Bangkok)",
+      "All meals included: Daily breakfast, lunch, and dinner as per itinerary",
+      "Bangkok (BKK) Airport pickup & departure drop-off in private AC vehicle",
+      "Coral Island speedboat tour with lunch",
+      "Alcazar Cabaret Show entry ticket & transfers",
+      "Nong Nooch Village entry ticket with lunch & Big Buddha visit",
+      "Enroute Tiger Topia entry ticket, tiger show & photo with tiger",
+      "Chao Phraya River Dinner Cruise with buffet dinner & live entertainment",
+      "Safari World & Marine Park entry tickets with lunch",
+      "Golden Buddha & Marble Buddha temple tour",
+      "All inter-city & local sightseeing transfers in AC vehicle",
+    ],
+    exclusions: [
+      "Optional water sports at Coral Island (parasailing, jet ski, banana boat, sea walking)",
+      "Personal expenses, laundry, and tips",
+      "Travel and medical insurance",
+      "GST & TCS as applicable",
+    ],
+    hotels: [
+      { city: "Pattaya", stay: "3/4 Star Hotels", nights: "3 nights" },
+      { city: "Bangkok", stay: "3/4 Star Hotels", nights: "2 nights" },
+    ],
+    experiences: [
+      "Pattaya Walking Street evening at your convenience",
+      "Coral Island beaches & Alcazar Cabaret Show",
+      "Nong Nooch Tropical Village & Big Buddha panoramic viewpoint",
+      "Tiger Topia tiger show & photo with tiger",
+      "Evening Chao Phraya Dinner Cruise under Bangkok's illuminated skyline",
+      "Safari World & Marine Park wildlife & dolphin shows",
+      "Golden Buddha & Marble Buddha temples in Bangkok",
+    ],
+    importantInfo: [
+      "Travel dates: 3rd February – 8th February (5 Nights / 6 Days).",
+      "Passport must be valid for at least 6 months from the date of travel with a minimum of 2 blank pages.",
+      "Dress code for temples: shoulders and knees must be respectfully covered.",
+    ],
+    cancellation: [
+      "30–60 days before departure: 20% of trip cost retained",
+      "16–30 days before departure: 50% of trip cost retained",
+      "Less than 15 days before departure: 100% non-refundable",
+      "Flight tickets and attraction vouchers are non-refundable once issued.",
+    ],
+    faqs: [
+      {
+        q: "What are the travel dates for this Thailand Getaway?",
+        a: "This 5N/6D itinerary is scheduled for 3rd February – 8th February.",
+      },
+      {
+        q: "Are meals included on all days?",
+        a: "Yes, daily breakfast, lunch, and dinner are included as per the itinerary, including lunches at Coral Island, Nong Nooch Village, Safari World, and on departure day.",
       },
     ],
     featured: true,

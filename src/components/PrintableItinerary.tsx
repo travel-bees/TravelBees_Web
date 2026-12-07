@@ -124,7 +124,11 @@ export function PrintableItinerary({
       : pkg.name.toUpperCase();
 
   const gallery = [pkg.imageId, ...(pkg.galleryIds || [])];
-  const advanceAmount = numericPrice >= 60000 ? "30,000/-" : "25,000/-";
+  const advanceAmount = pkg.advancePayment
+    ? `${pkg.advancePayment.toLocaleString("en-IN")}/-`
+    : numericPrice >= 60000
+    ? "30,000/-"
+    : "25,000/-";
 
   const days = pkg.itinerary;
 
@@ -284,7 +288,7 @@ export function PrintableItinerary({
                   <tr className="border-b border-black font-bold text-red-600">
                     <td className="border-r border-black py-1 px-3">Package Cost Per Person</td>
                     <td className="border-r border-black py-1 px-3 text-sm">
-                      {effectivePriceLabel}/- + 5% GST Per Person
+                      {effectivePriceLabel}/-{pkg.hideGst ? "" : " + 5% GST"} Per Person
                     </td>
                     <td className="py-1 px-3 text-center">-</td>
                   </tr>
@@ -499,6 +503,38 @@ export function PrintableItinerary({
                   </tr>
                 </tbody>
               </table>
+
+              <div className="border-b border-[#c25e00] pb-0.5 mb-1.5">
+                <h4 className="text-[11px] font-bold text-[#c25e00] uppercase tracking-wide">
+                  BANK DETAILS
+                </h4>
+              </div>
+              <table className="w-full border-collapse border border-black text-[10px]">
+                <tbody>
+                  <tr className="border-b border-black">
+                    <td className="border-r border-black bg-slate-100 py-1 px-3 font-bold w-1/4">
+                      Account Name
+                    </td>
+                    <td className="border-r border-black py-1 px-3 font-semibold w-1/4">
+                      Travel Bees Holidays
+                    </td>
+                    <td className="border-r border-black bg-slate-100 py-1 px-3 font-bold w-1/4">
+                      Account Number
+                    </td>
+                    <td className="py-1 px-3 font-semibold w-1/4">50200120795567</td>
+                  </tr>
+                  <tr>
+                    <td className="border-r border-black bg-slate-100 py-1 px-3 font-bold">
+                      IFSC Code
+                    </td>
+                    <td className="border-r border-black py-1 px-3 font-semibold">HDFC0001750</td>
+                    <td className="border-r border-black bg-slate-100 py-1 px-3 font-bold">
+                      Branch
+                    </td>
+                    <td className="py-1 px-3 font-semibold">Girinagar Branch</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
 
             {/* Cancellation Policy */}
@@ -513,20 +549,16 @@ export function PrintableItinerary({
               </p>
               <ul className="list-disc pl-5 text-[9.5px] text-slate-950 space-y-0.5 mb-1.5">
                 <li>
-                  If cancellation is made any time not less than 16 days prior to departure, 20-30% of
-                  Package Cost shall be deducted.
+                  If cancellation is made 30 to 60 days prior to departure, 20% of Package Cost
+                  shall be deducted.
                 </li>
                 <li>
-                  If cancellation is made 15 to 07 days prior to departure, 50-60% of tour cost shall
+                  If cancellation is made 16 to 30 days prior to departure, 50% of tour cost shall
                   be deducted.
                 </li>
                 <li>
-                  If cancellation is made 06 to 03 days prior to departure, 75-85% of tour cost shall
-                  be deducted.
-                </li>
-                <li>
-                  In case passenger is no show at the time of departure, 100% of tour cost shall be
-                  deducted.
+                  If cancellation is made less than 15 days prior to departure or in case of no
+                  show, 100% of tour cost shall be deducted.
                 </li>
               </ul>
               <p className="text-[9.5px] text-slate-900 mb-1.5 leading-relaxed">
@@ -557,19 +589,19 @@ export function PrintableItinerary({
                 <tbody>
                   <tr className="border-b border-black text-center">
                     <td className="border-r border-black py-0.5 px-3 text-left font-medium">
-                      More than 60 days
+                      30 - 60 days
                     </td>
-                    <td className="py-0.5 px-3 font-bold">10 %</td>
+                    <td className="py-0.5 px-3 font-bold">20 %</td>
                   </tr>
                   <tr className="border-b border-black text-center">
                     <td className="border-r border-black py-0.5 px-3 text-left font-medium">
-                      60 - 46 days
+                      16 - 30 days
                     </td>
                     <td className="py-0.5 px-3 font-bold">50 %</td>
                   </tr>
                   <tr className="border-b border-black text-center">
                     <td className="border-r border-black py-0.5 px-3 text-left font-medium">
-                      45 - 01 days
+                      &lt; 15 days
                     </td>
                     <td className="py-0.5 px-3 font-bold">100 %</td>
                   </tr>

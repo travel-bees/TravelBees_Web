@@ -1,9 +1,8 @@
 import type { GroupDeparture } from "./types";
-import mmMain from "../images/Magical Malaysia/main.jpg";
+import thailandImg from "../images/International/Thailand.jfif";
 import teMain from "../images/Thailand Escape/main.jpg";
 import ttMain from "../images/Tropical Thailand/main.jpg";
 import vnMain from "../images/International/Vietnam.avif";
-import dubaiImg from "../images/International/Dubai.jpg";
 
 /**
  * Fixed-departure group tours.
@@ -11,20 +10,6 @@ import dubaiImg from "../images/International/Dubai.jpg";
  * never invent urgency that isn't there.
  */
 export const departures: GroupDeparture[] = [
-  {
-    id: "dxb-feb",
-    destination: "Dubai & Abu Dhabi Explorer",
-    country: "Dubai · Abu Dhabi",
-    departureDate: "12 February 2026",
-    month: "February",
-    duration: "5N / 6D",
-    price: 110000,
-    originalPrice: 120000,
-    tripType: "International",
-    badge: "All Inclusive",
-    imageId: dubaiImg,
-    packageSlug: "dubai-explorer",
-  },
   {
     id: "th-bp-jan",
     destination: "Thailand Getaway",
@@ -35,23 +20,23 @@ export const departures: GroupDeparture[] = [
     price: 62999,
     originalPrice: 65000,
     tripType: "International",
-    badge: "Early Bird",
+    badge: "Sold Out",
     imageId: teMain,
     packageSlug: "thailand-pattaya-bangkok",
   },
   {
-    id: "my-kl-jan",
-    destination: "Magical Malaysia",
-    country: "Kuala Lumpur",
-    departureDate: "15 January 2026",
-    month: "January",
-    duration: "3N / 4D",
-    price: 54999,
-    originalPrice: 58000,
+    id: "th-pb-feb",
+    destination: "Thailand Explorer",
+    country: "Pattaya · Bangkok",
+    departureDate: "03 February 2026",
+    month: "February",
+    duration: "5N / 6D",
+    price: 64999,
+    originalPrice: 67999,
     tripType: "International",
     badge: "Early Bird",
-    imageId: mmMain,
-    packageSlug: "malaysia-highlights",
+    imageId: thailandImg,
+    packageSlug: "thailand-getaway-feb",
   },
   // {
   //   id: "th-grand-tour-jan",
