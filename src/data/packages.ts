@@ -21,6 +21,11 @@ import thailandImg from "../images/International/Thailand.jfif";
 import tpWalkingStreet from "../images/Thailand Party/walking-street.jpg";
 import tpTigerTopia from "../images/Thailand Party/tiger-topia.jpg";
 
+import pjJagannath from "../images/Puri Jagannath/jagannath-temple.jpg";
+import pjBhubaneswar from "../images/Puri Jagannath/bhubaneswar-lingaraj.jpg";
+import pjKonark from "../images/Puri Jagannath/konark-sun-temple.jpg";
+import pjChilika from "../images/Puri Jagannath/chilika-lake.jpg";
+
 import tbMain from "../images/Tropical Bali/main.jpg";
 import tb1 from "../images/Tropical Bali/1.jfif";
 import tb2 from "../images/Tropical Bali/2.jfif";
@@ -1668,6 +1673,115 @@ export const packages: TravelPackage[] = [
       {
         q: "Are meals included on all days?",
         a: "Yes, daily breakfast, lunch, and dinner are included as per the itinerary, including lunches at Coral Island, Nong Nooch Village, Safari World, and on departure day.",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "puri-jagannath-golden-tour",
+    name: "Puri Jagannath Golden Tour",
+    destination: "Puri · Bhubaneswar · Konark",
+    region: "Domestic",
+    category: "Domestic",
+    duration: "2N / 3D",
+    nights: 2,
+    tripType: "Domestic · Heritage & Spiritual",
+    styles: ["Family", "Private", "All Inclusive", "Spiritual"],
+    startingCity: "Bengaluru (BLR)",
+    bestTime: "16 – 18 Feb",
+    price: 29999,
+    priceLabel: "₹29,999",
+    originalPrice: 31999,
+    originalPriceLabel: "₹31,999",
+    advancePayment: 15000,
+    mealPlan: "All Meals Included",
+    imageId: pjJagannath,
+    galleryIds: [pjBhubaneswar, pjChilika, pjKonark, pjJagannath],
+    tagline: "Bhubaneswar temples, Pipili, Shri Jagannath Darshan, Chilika Lake, Konark Sun Temple & Raghurajpur",
+    description:
+      "Embark on a sacred 2N/3D Puri Jagannath Golden Tour (16 – 18 Feb) featuring 2-way flights, premium accommodation, all meals, Bhubaneswar heritage sightseeing, Shri Jagannath Temple darshan & flag-changing ceremony, Chilika Lake at Satapada, Konark Sun Temple, Chandrabhaga Beach, and Raghurajpur Crafts Village.",
+    overview:
+      "A thoughtfully paced 3-day spiritual and cultural journey through Odisha's Golden Triangle from 16th Feb to 18th Feb. Includes 2-way flights, premium hotel accommodation in Puri, all meals, airport transfers, and sightseeing in a comfortable AC vehicle with all parking charges, toll taxes, and driver allowances covered.",
+    highlights: [
+      "2-way flights included",
+      "2 nights premium hotel accommodation in Puri with all meals included",
+      "Bhubaneswar local sightseeing: Lingaraj, Mukteswar, Rajarani Temples, Dhauli Shanti Stupa & Khandagiri–Udayagiri Jain Caves",
+      "Enroute Pipili applique handicrafts village",
+      "Early morning Shri Jagannath Temple darshan & evening flag-changing ceremony / Aarti",
+      "Satapada, Chilika Lake excursion (Asia's largest brackish water lagoon)",
+      "Puri temple circuit: Gundicha Temple, Loknath Temple, Siddha Mahavir Temple & Golden Beach",
+      "Konark Sun Temple (UNESCO World Heritage Site), Chandrabhaga Beach & Raghurajpur Heritage Crafts Village",
+      "Comfortable AC vehicle with airport transfers, parking charges, toll taxes & driver allowances included",
+    ],
+    itinerary: [
+      {
+        day: "Day 01 (16 Feb)",
+        title: "Bhubaneswar Arrival ➡️ Local Sightseeing ➡️ Pipili ➡️ Puri 🛕",
+        image: pjBhubaneswar,
+        description:
+          "On arrival at Bhubaneswar Airport, meet and greet and proceed for Bhubaneswar local sightseeing in a comfortable AC vehicle. Visit the famous Lingaraj Temple, Mukteswar Temple, Rajarani Temple, Dhauli Shanti Stupa, and Khandagiri–Udayagiri Jain Caves. Later, proceed towards Puri via Pipili, famous for its colourful applique handicrafts. On arrival at Puri, check in to the hotel. Overnight stay at Puri.",
+        meals: "Lunch & Dinner",
+      },
+      {
+        day: "Day 02 (17 Feb)",
+        title: "Shri Jagannath Darshan, Chilika Lake, Puri Temples & Golden Beach 🙏🌊",
+        image: pjJagannath,
+        description:
+          "Early Morning: Visit Shri Jagannath Temple for divine darshan and seek the blessings of Lord Jagannath. Return to the hotel for breakfast. Morning: Proceed for an excursion to Satapada, Chilika Lake—enjoy the scenic beauty of Asia's largest brackish water lagoon and a boat ride to explore the lake and spot the famous Irrawaddy dolphins (boat ride at additional cost and subject to availability). Afternoon: Return to Puri and visit Gundicha Temple, Loknath Temple, and Siddha Mahavir Temple. Evening: Witness the sacred flag-changing ceremony at Shri Jagannath Temple, followed by the divine evening Aarti (subject to temple timings). Later, visit Golden Beach for a relaxing evening by the seashore and explore local markets for shopping and souvenirs. Return to the hotel for dinner and overnight stay at Puri.",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 03 (18 Feb)",
+        title: "Konark Sun Temple, Chandrabhaga Beach & Raghurajpur ➡️ Airport Drop ☀️✈️",
+        image: pjKonark,
+        description:
+          "After breakfast, check out from the hotel and proceed towards Konark. Visit the world-famous Sun Temple, a UNESCO World Heritage Site, followed by beautiful Chandrabhaga Beach. Later, visit Raghurajpur Heritage Crafts Village, famous for traditional Pattachitra paintings and handicrafts. After completing sightseeing, proceed towards Bhubaneswar Airport for your return flight.",
+        meals: "Breakfast & Lunch",
+      },
+    ],
+    inclusions: [
+      "2-way flights included",
+      "2 nights premium accommodation in Puri",
+      "All meals included (Breakfast, Lunch & Dinner as per itinerary)",
+      "Bhubaneswar Airport pickup and drop-off in comfortable AC vehicle",
+      "All sightseeing tours as per itinerary in comfortable AC vehicle",
+      "All applicable parking charges, toll taxes, and driver allowances",
+    ],
+    exclusions: [
+      "Chilika Lake boat ride at Satapada (at additional cost and subject to availability)",
+      "Personal expenses, laundry, tips, and camera/monument fees if any",
+      "Travel insurance",
+      "GST as applicable",
+    ],
+    hotels: [
+      { city: "Puri", stay: "Premium Hotel", nights: "2 nights" },
+    ],
+    experiences: [
+      "Sacred darshan & flag-changing ceremony at Shri Jagannath Temple",
+      "Ancient Kalinga temples & Jain caves of Bhubaneswar",
+      "Chilika Lake brackish water lagoon & Irrawaddy dolphin spotting",
+      "UNESCO World Heritage Konark Sun Temple & Chandrabhaga Beach",
+      "Traditional Pattachitra art at Raghurajpur & Pipili applique crafts",
+    ],
+    importantInfo: [
+      "Travel dates: 16th February – 18th February (2 Nights / 3 Days).",
+      "Chilika Lake boat ride is at additional cost and subject to weather and availability.",
+      "Shri Jagannath Temple flag-changing ceremony and evening Aarti are subject to temple timings; modest traditional attire is recommended.",
+    ],
+    cancellation: [
+      "30–60 days before departure: 20% of trip cost retained",
+      "16–30 days before departure: 50% of trip cost retained",
+      "Less than 15 days before departure: 100% non-refundable",
+      "Flight tickets are non-refundable once issued.",
+    ],
+    faqs: [
+      {
+        q: "Are flights, accommodation, and all meals included?",
+        a: "Yes! This package includes 2-way flights, 2 nights premium accommodation in Puri, all meals, airport transfers, sightseeing in an AC vehicle, parking charges, toll taxes, and driver allowances.",
+      },
+      {
+        q: "Is the Chilika Lake boat ride included in the package?",
+        a: "The transfer and excursion to Satapada (Chilika Lake) are included; the boat ride to spot Irrawaddy dolphins is at additional cost and subject to availability.",
       },
     ],
     featured: true,

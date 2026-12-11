@@ -3,6 +3,7 @@ import thailandImg from "../images/International/Thailand.jfif";
 import teMain from "../images/Thailand Escape/main.jpg";
 import ttMain from "../images/Tropical Thailand/main.jpg";
 import vnMain from "../images/International/Vietnam.avif";
+import pjJagannath from "../images/Puri Jagannath/jagannath-temple.jpg";
 
 /**
  * Fixed-departure group tours.
@@ -37,6 +38,20 @@ export const departures: GroupDeparture[] = [
     badge: "Early Bird",
     imageId: thailandImg,
     packageSlug: "thailand-getaway-feb",
+  },
+  {
+    id: "puri-feb",
+    destination: "Puri Jagannath Golden Tour",
+    country: "Puri · Bhubaneswar · Konark",
+    departureDate: "16 February 2026",
+    month: "February",
+    duration: "2N / 3D",
+    price: 29999,
+    originalPrice: 31999,
+    tripType: "Domestic",
+    badge: "Early Bird",
+    imageId: pjJagannath,
+    packageSlug: "puri-jagannath-golden-tour",
   },
   // {
   //   id: "th-grand-tour-jan",
