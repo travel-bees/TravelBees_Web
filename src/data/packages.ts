@@ -26,6 +26,9 @@ import pjBhubaneswar from "../images/Puri Jagannath/bhubaneswar-lingaraj.jpg";
 import pjKonark from "../images/Puri Jagannath/konark-sun-temple.jpg";
 import pjChilika from "../images/Puri Jagannath/chilika-lake.jpg";
 
+import bcKuta from "../images/Bali Couple/kuta-resort.jpg";
+import bcNusaPenida from "../images/Bali Couple/nusa-penida.jpg";
+
 import tbMain from "../images/Tropical Bali/main.jpg";
 import tb1 from "../images/Tropical Bali/1.jfif";
 import tb2 from "../images/Tropical Bali/2.jfif";
@@ -1231,7 +1234,7 @@ export const packages: TravelPackage[] = [
     ],
     importantInfo: [
       "All-inclusive package covering meals, admissions, and private (PVT) transfers.",
-      "Fixed group departure: 12 February 2026.",
+      "Fixed group departure: 12 February 2027.",
       "BAPS Hindu Temple in Abu Dhabi is closed for visitors on Mondays.",
       "Modest dress code (covered shoulders and knees, headscarf for women) is mandatory for visiting Sheikh Zayed Grand Mosque.",
       "Burj Khalifa ticket is for non-prime hours (124th floor observatory).",
@@ -1782,6 +1785,145 @@ export const packages: TravelPackage[] = [
       {
         q: "Is the Chilika Lake boat ride included in the package?",
         a: "The transfer and excursion to Satapada (Chilika Lake) are included; the boat ride to spot Irrawaddy dolphins is at additional cost and subject to availability.",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "bali-private-couple-escape",
+    name: "Bali Private Couple Escape",
+    destination: "Bali",
+    region: "International",
+    category: "International",
+    duration: "5N / 6D",
+    nights: 5,
+    tripType: "International · Private Couple",
+    styles: ["Private", "Honeymoon", "Couples", "Luxury"],
+    startingCity: "Bengaluru (BLR)",
+    bestTime: "28 Jan – 02 Feb",
+    price: 32000,
+    priceLabel: "₹32,000",
+    advancePayment: 15000,
+    mealPlan: "Daily Breakfast + Nusa Penida Lunch",
+    imageId: baliImg,
+    galleryIds: [bcKuta, tb3, tb2, tb1, tb4, bcNusaPenida],
+    tagline: "Private couple retreat across Kuta, Uluwatu, North Bali, Ubud, Kintamani & Nusa Penida",
+    description:
+      "An intimate 5N/6D private couple getaway in Bali (28 Jan – 02 Feb) featuring couple water sports, Uluwatu Temple & Kecak Dance, North Bali's Ulun Danu Beratan & Handara Gate, Ubud & Kintamani highlands, and a full-day Nusa Penida island tour.",
+    overview:
+      "Crafted exclusively for couples from 28th January to 2nd February, this 6-day private Bali retreat blends coastal romance, island adventure, and serene highland culture. Enjoy seamless private airport and sightseeing transfers, thrilling water sports for two, sunset views at Uluwatu with the iconic Kecak Dance, misty North Bali temples and hot springs, Ubud & Kintamani's volcanic panoramas, and an unforgettable fast-boat excursion to Nusa Penida's dramatic cliffs and natural infinity pools.",
+    highlights: [
+      "Private airport pickup & drop-off at Ngurah Rai International Airport (DPS) with dedicated vehicle & driver",
+      "5 nights accommodation in handpicked couple-friendly hotels across Kuta & Ubud with daily breakfast",
+      "Couple Water Sports: 1 Round Banana Boat, 1 Round Jet Ski & 1 Couple Parasailing experience",
+      "Cliffside Uluwatu Temple sunset visit & traditional Ramayana Kecak Dance (tickets included)",
+      "North Bali Tour: Ulun Danu Beratan Temple, Handara Gate ('Gate of Heaven') & Banjar Hot Springs",
+      "Full-Day Ubud & Kintamani Tour featuring highland viewpoints and cultural landscapes",
+      "Full-Day Nusa Penida Island Tour by fast boat: Kelingking Cliff, Broken Beach, Angel's Billabong & Crystal Bay with local lunch",
+    ],
+    itinerary: [
+      {
+        day: "Day 01 (28 Jan)",
+        title: "Arrival at Bali (DPS) ➡️ Kuta Hotel Check-In 🌺",
+        image: bcKuta,
+        description:
+          "Arrive at Ngurah Rai International Airport (DPS), where our friendly driver greets you for a smooth, private transfer to your hotel in Kuta. Complete check-in and unwind at leisure, soaking in your first evening in Bali together.",
+      },
+      {
+        day: "Day 02 (29 Jan)",
+        title: "Water Sports, Uluwatu Temple & Kecak Fire Dance 🌊🔥",
+        image: tb3,
+        description:
+          "After breakfast at the hotel, head to the coast for an exhilarating morning of ocean adventures—including 1 round of Banana Boat, 1 round of Jet Ski, and 1 Couple Parasailing experience with stunning beach views. In the evening, visit the dramatic cliffside Uluwatu Temple overlooking the Indian Ocean, followed by the mesmerizing Balinese Ramayana Kecak Dance (all tickets included) before returning to your hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 03 (30 Jan)",
+        title: "North Bali Cultural & Scenic Highland Tour ⛩️🌿",
+        image: tb1,
+        description:
+          "After breakfast, embark on a full-day private tour through North Bali's serene highlands. Visit the iconic Ulun Danu Beratan Temple set on the tranquil shores of Lake Beratan, capture timeless photos at the famous Handara Gate ('Gate of Heaven'), and unwind in the soothing natural warm pools of Banjar Hot Springs surrounded by lush countryside before returning to your hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 04 (31 Jan)",
+        title: "Check-out ➡️ Full-Day Ubud & Kintamani Tour 🌋🌴",
+        image: tb4,
+        description:
+          "After breakfast, check out from your Kuta hotel and set out on a scenic full-day Ubud and Kintamani Tour. Journey through Bali's cultural heartland and terraced landscapes to take in breathtaking volcanic views of Mount Batur and Lake Batur from Kintamani, explore Ubud's artistic charm, and check in to your next hotel for a relaxing evening.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 05 (01 Feb)",
+        title: "Full-Day Nusa Penida Island Adventure 🏝️🚤",
+        image: bcNusaPenida,
+        description:
+          "After breakfast, transfer to the harbor and board a fast boat to the breathtaking island of Nusa Penida. Marvel at the iconic T-Rex shaped Kelingking Cliff, admire the natural rock arch of Broken Beach, gaze into the crystal-clear infinity pool at Angel's Billabong, and relax at Crystal Bay with a local lunch included. Return by fast boat to Bali and transfer back to your hotel.",
+        meals: "Breakfast & Local Lunch",
+      },
+      {
+        day: "Day 06 (02 Feb)",
+        title: "Leisurely Morning & Airport Departure (DPS) ✈️",
+        image: baliImg,
+        description:
+          "Enjoy breakfast at your hotel and pack your memories of Bali. Meet your private driver for a comfortable, punctual transfer with luggage assistance to Ngurah Rai International Airport (DPS) for your departure flight home.",
+        meals: "Breakfast",
+      },
+    ],
+    inclusions: [
+      "5 nights accommodation in Bali (3N Kuta + 2N Ubud) with daily breakfast",
+      "Private arrival and departure transfers from/to Ngurah Rai International Airport (DPS)",
+      "All local and inter-city sightseeing transfers in a private AC vehicle with professional driver",
+      "Water sports package: 1 Round Banana Boat, 1 Round Jet Ski & 1 Couple Parasailing",
+      "Uluwatu Temple & Kecak Fire Dance entry tickets",
+      "North Bali Tour (Ulun Danu Beratan, Handara Gate & Banjar Hot Springs) with entries as per package",
+      "Full-day Ubud & Kintamani sightseeing tour",
+      "Full-day Nusa Penida Island Tour with return fast-boat transfers and local lunch",
+    ],
+    exclusions: [
+      "International airfare (flights not included)",
+      "Indonesia Visa on Arrival / e-VOA fees (visa not included)",
+      "Lunches and dinners (except local lunch during Nusa Penida tour)",
+      "Bali tourist levy, personal expenses, tips, and optional activities",
+      "Travel and medical insurance",
+      "GST & TCS as applicable",
+    ],
+    hotels: [
+      { city: "Kuta", stay: "4★ Couple-Friendly Hotel", nights: "3 nights" },
+      { city: "Ubud", stay: "4★ Resort / Hotel", nights: "2 nights" },
+    ],
+    experiences: [
+      "Couple parasailing, jet ski & banana boat adventure",
+      "Cliffside sunset & Kecak Fire Dance at Uluwatu Temple",
+      "Lakefront Ulun Danu Beratan Temple & Handara Gate photos",
+      "Natural warm thermal pools at Banjar Hot Springs",
+      "Ubud & Kintamani volcanic mountain viewpoints",
+      "Nusa Penida's Kelingking Cliff, Broken Beach & Angel's Billabong",
+    ],
+    importantInfo: [
+      "Travel dates: 28th January – 2nd February (5 Nights / 6 Days).",
+      "International flights and Indonesia visa fees are not included in the ₹32,000 per person package cost.",
+      "Passport must be valid for at least 6 months from the date of travel with a minimum of 2 blank pages.",
+      "Water sports and fast-boat crossings to Nusa Penida are subject to sea and weather conditions.",
+    ],
+    cancellation: [
+      "30–60 days before departure: 20% of trip cost retained",
+      "16–30 days before departure: 50% of trip cost retained",
+      "Less than 15 days before departure: 100% non-refundable",
+      "Fast-boat tickets and attraction vouchers are non-refundable once issued.",
+    ],
+    faqs: [
+      {
+        q: "Are flights and Bali visa included in ₹32,000 per person?",
+        a: "No, international flights and Indonesia visa fees are excluded and can be arranged separately on request.",
+      },
+      {
+        q: "Is this a private tour for couples?",
+        a: "Yes! All airport transfers, hotel stays, water sports (including couple parasailing), and mainland Bali sightseeing are arranged privately for couples.",
+      },
+      {
+        q: "What are the travel dates for this package?",
+        a: "This curated couple retreat is scheduled for 28th January – 2nd February (5 Nights / 6 Days).",
       },
     ],
     featured: true,
