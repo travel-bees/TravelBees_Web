@@ -32,6 +32,10 @@ import bcNusaPenida from "../images/Bali Couple/nusa-penida.jpg";
 import pbResort from "../images/Phuket BOGO/phuket-resort.jpg";
 import pbJamesBond from "../images/Phuket BOGO/james-bond-island.jpg";
 
+import hnHotel from "../images/Hanoi BOGO/hanoi-hotel.jpg";
+import hnHalong from "../images/Hanoi BOGO/halong-bay.jpg";
+import hnTamCoc from "../images/Hanoi BOGO/tam-coc.jpg";
+
 import tbMain from "../images/Tropical Bali/main.jpg";
 import tb1 from "../images/Tropical Bali/1.jfif";
 import tb2 from "../images/Tropical Bali/2.jfif";
@@ -1929,10 +1933,10 @@ export const packages: TravelPackage[] = [
     styles: ["Buy 1 Get 1", "Land Package", "Private", "Couples", "Family"],
     startingCity: "Ngurah Rai (DPS) · Land Only",
     bestTime: "Book by 31 Dec 2026 · Travel by 28 Feb 2027",
-    price: 50000,
-    priceLabel: "₹50,000",
-    originalPrice: 75000,
-    originalPriceLabel: "₹75,000",
+    price: 49999,
+    priceLabel: "₹49,999",
+    originalPrice: 74999,
+    originalPriceLabel: "₹74,999",
     mealPlan: "Meals as per itinerary",
     imageId: tbMain,
     galleryIds: [tb2, tb3, bcNusaPenida, tb4, baliImg],
@@ -2007,6 +2011,8 @@ export const packages: TravelPackage[] = [
       "Meals other than those specified in the itinerary",
       "Bali tourist levy, personal expenses, tips, and optional activities",
       "Travel and medical insurance",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
     ],
     hotels: [
       { city: "Bali", stay: "4★ Hotel / Resort", nights: "4 nights" },
@@ -2055,16 +2061,16 @@ export const packages: TravelPackage[] = [
     styles: ["Buy 1 Get 1", "Land Package", "Private", "Couples", "Family"],
     startingCity: "Phuket (HKT) · Land Only",
     bestTime: "Book by 31 Dec 2026 · Travel by 28 Feb 2027",
-    price: 50000,
-    priceLabel: "₹50,000",
-    originalPrice: 75000,
-    originalPriceLabel: "₹75,000",
+    price: 49999,
+    priceLabel: "₹49,999",
+    originalPrice: 74999,
+    originalPriceLabel: "₹74,999",
     mealPlan: "Meals as per itinerary",
     imageId: ttMain,
     galleryIds: [pbResort, tt1, tt2, tt4, pbJamesBond],
     tagline: "Buy 1 Get 1 (2027 Land Package) — Phi Phi Islands, Maya Bay, Phuket City Tour & James Bond Island",
     description:
-      "Includes private Phuket Airport transfers, Phi Phi Islands & Maya Bay speedboat tour with lunch, private Phuket City Tour, and James Bond Island long-tail boat tour with canoeing and lunch.",
+      "Includes Phi Phi Islands & Maya Bay speedboat tour with lunch, private Phuket City Tour, James Bond Island long-tail boat tour (canoeing and lunch)",
     overview:
       "A 5-day, 4-night tropical Phuket land-only escape under our 2027 Buy 1 Get 1 offer (booking valid through 31st December 2026; travel valid through 28th February 2027). Enjoy seamless private transfers from Phuket International Airport, a full-day speedboat adventure to Phi Phi Islands and Maya Bay, a private cultural tour of Phuket Old Town, Wat Chalong and Karon Viewpoint, and a scenic long-tail boat & canoeing excursion to James Bond Island in Phang Nga Bay. Flights and visa are excluded; meals are as per itinerary.",
     highlights: [
@@ -2128,6 +2134,8 @@ export const packages: TravelPackage[] = [
       "National Park entry fees if not specified & optional water sports",
       "Meals other than those specified in the itinerary",
       "Personal expenses, tips, and travel insurance",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
     ],
     hotels: [
       { city: "Phuket", stay: "4★ Hotel / Resort", nights: "4 nights" },
@@ -2157,6 +2165,240 @@ export const packages: TravelPackage[] = [
       },
       {
         q: "Are flights and visa included in this Phuket Buy 1 Get 1 package?",
+        a: "No, this is a Land Package only — international flights and visa fees are excluded. Meals are as per the itinerary.",
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: "hanoi-bogo-2027",
+    name: "Hanoi — Peaceful Chaos",
+    destination: "Hanoi · Ha Long Bay · Tam Coc",
+    region: "International",
+    category: "International",
+    duration: "4N / 5D",
+    nights: 4,
+    tripType: "Land Package · Buy 1 Get 1",
+    styles: ["Buy 1 Get 1", "Land Package", "Private", "Couples", "Family"],
+    startingCity: "Hanoi (HAN) · Land Only",
+    bestTime: "Book by 31 Dec 2026 · Travel by 28 Feb 2027",
+    price: 54999,
+    priceLabel: "₹54,999",
+    originalPrice: 79999,
+    originalPriceLabel: "₹79,999",
+    mealPlan: "Meals as per itinerary",
+    imageId: hnHalong,
+    galleryIds: [hnHotel, vnMain, hnHalong, hnTamCoc, vn4],
+    tagline: "Buy 1 Get 1 (2027 Land Package) — Hanoi City Tour, Train Street, Lotte Deck, Ha Long Bay Cruise & Tam Coc",
+    description:
+      "Includes Hanoi City Tour with Train Street & Lotte Observation Deck, full-day Ha Long Bay Cruise with lunch, and Tam Coc (Ninh Binh') sampan tour.",
+    overview:
+      "A 5-day, 4-night Hanoi, Ha Long Bay, and Tam Coc land-only escape under our 2027 Buy 1 Get 1 offer (booking valid through 31st December 2026; travel valid through 28th February 2027). Discover Hanoi's cultural landmarks, iconic Train Street, and 360° skyline views from Lotte Observation Deck; cruise the emerald waters and limestone karsts of UNESCO-listed Ha Long Bay; and glide by traditional sampan boat through the caves and rice paddies of Tam Coc in Ninh Binh. Flights and visa are excluded; meals are as per itinerary.",
+    highlights: [
+      "Buy 1 Get 1 Offer (Land Package Only) — Book by 31 Dec 2026, Travel until 28 Feb 2027",
+      "Private arrival & departure transfers from Noi Bai International Airport (HAN)",
+      "Hanoi City Tour: Ho Chi Minh Mausoleum, One Pillar Pagoda, Temple of Literature, Train Street & Lotte Observation Deck",
+      "Full-Day Ha Long Bay UNESCO Cruise with limestone caves, kayaking/bamboo boat & Vietnamese lunch onboard",
+      "Full-Day Tam Coc ('Ha Long Bay on Land') sampan boat ride along Ngo Dong River in Ninh Binh with local lunch",
+    ],
+    itinerary: [
+      {
+        day: "Day 01",
+        title: "Arrival at Hanoi (HAN) ➡️ Hotel Check-In 🏮",
+        image: hnHotel,
+        description:
+          "Arrive at Noi Bai International Airport (HAN), where your driver greets you at the arrival hall with luggage assistance for a smooth private AC transfer directly to your Hanoi hotel. Complete check-in and unwind at leisure.",
+      },
+      {
+        day: "Day 02",
+        title: "Hanoi City Tour, Train Street & Lotte Observation Deck 🚂🏙️",
+        image: vnMain,
+        description:
+          "After breakfast, explore Hanoi's cultural icons—Ho Chi Minh Mausoleum (outside view if closed), One Pillar Pagoda, and the Temple of Literature (Vietnam's first national university). Continue to the famous Hanoi Train Street (subject to local regulations and train schedule; cafe beverages self-paid), and cap off with 360° city views from the Lotte Observation Deck before returning to your hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 03",
+        title: "Full-Day Ha Long Bay UNESCO Cruise 🛳️⛰️",
+        image: hnHalong,
+        description:
+          "After breakfast, travel comfortably to Ha Long Bay and board your day cruise through this UNESCO World Heritage Site. Sail past towering limestone karsts and emerald waters, explore scenic caves and islands, enjoy kayaking or a bamboo boat ride (as per selected cruise), and savor a fresh local Vietnamese lunch onboard before returning to your Hanoi hotel.",
+        meals: "Breakfast & Onboard Lunch",
+      },
+      {
+        day: "Day 04",
+        title: "Full-Day Tam Coc ('Ha Long Bay on Land') Sampan Tour 🛶🌾",
+        image: hnTamCoc,
+        description:
+          "After breakfast, take a private scenic drive to Ninh Binh Province and board a traditional sampan boat at Tam Coc. Glide peacefully along the Ngo Dong River through limestone caves and lush green rice paddies framed by dramatic karst peaks, enjoy a local Vietnamese lunch, and return to your Hanoi hotel in the evening.",
+        meals: "Breakfast & Local Lunch",
+      },
+      {
+        day: "Day 05",
+        title: "Departure Transfer to Hanoi Airport (HAN) ✈️",
+        image: vn4,
+        description:
+          "Enjoy breakfast at your hotel and complete check-out. Meet your professional driver with luggage assistance for a timely, comfortable private AC transfer to Noi Bai International Airport (HAN) departure terminal for your onward flight home.",
+        meals: "Breakfast",
+      },
+    ],
+    inclusions: [
+      "4 nights accommodation in Hanoi with daily breakfast",
+      "Private arrival and departure transfers from/to Noi Bai International Airport (HAN)",
+      "Hanoi half-day city tour with Train Street & Lotte Observation Deck",
+      "Full-day Ha Long Bay cruise with transfers, cave visit & Vietnamese lunch onboard",
+      "Full-day Tam Coc (Ninh Binh) private tour with sampan boat ride & local lunch",
+    ],
+    exclusions: [
+      "International airfare (flights not included — Land Package only)",
+      "Vietnam visa / e-Visa fees (visa not included)",
+      "Cafe beverages at Hanoi Train Street & meals other than those specified in the itinerary",
+      "Personal expenses, tips, and travel insurance",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
+    ],
+    hotels: [
+      { city: "Hanoi", stay: "4★ Hotel", nights: "4 nights" },
+    ],
+    experiences: [
+      "Hanoi's Ho Chi Minh Mausoleum, One Pillar Pagoda & Temple of Literature",
+      "Famous Hanoi Train Street & 360° views from Lotte Observation Deck",
+      "Cruising UNESCO-listed Ha Long Bay past emerald limestone karsts",
+      "Traditional sampan boat ride through Tam Coc caves & rice paddies",
+    ],
+    importantInfo: [
+      "Buy 1 Get 1 Offer (2027) — Land Packages Only (Flights & Visa excluded).",
+      "Booking Period: Valid until 31st December 2026.",
+      "Travel Period: Valid until 28th February 2027.",
+      "Hanoi Train Street access is subject to local authority regulations and train schedule; Ho Chi Minh Mausoleum is viewed from outside on closure days.",
+    ],
+    cancellation: [
+      "30–60 days before departure: 20% of trip cost retained",
+      "16–30 days before departure: 50% of trip cost retained",
+      "Less than 15 days before departure: 100% non-refundable",
+      "Cruise and attraction vouchers are non-refundable once issued.",
+    ],
+    faqs: [
+      {
+        q: "What are the booking and travel dates for this Buy 1 Get 1 offer?",
+        a: "Bookings must be completed by 31st December 2026, for travel valid through 28th February 2027.",
+      },
+      {
+        q: "Are flights and Vietnam visa included in this package?",
+        a: "No, this is a Land Package only — international flights and Vietnam visa fees are excluded. Meals are as per the itinerary.",
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: "malaysia-bogo-2027",
+    name: "Malaysia — Kuala Lumpur & Genting",
+    destination: "Kuala Lumpur · Putrajaya · Genting Highlands",
+    region: "International",
+    category: "International",
+    duration: "3N / 4D",
+    nights: 3,
+    tripType: "Land Package · Buy 1 Get 1",
+    styles: ["Buy 1 Get 1", "Land Package", "Private", "Couples", "Family"],
+    startingCity: "Kuala Lumpur (KUL) · Land Only",
+    bestTime: "Book by 31 Dec 2026 · Travel by 28 Feb 2027",
+    price: 54999,
+    priceLabel: "₹54,999",
+    originalPrice: 74999,
+    originalPriceLabel: "₹74,999",
+    mealPlan: "Meals as per itinerary",
+    imageId: mm1,
+    galleryIds: [mm3, mm2, mm4, mm1, mmMain],
+    tagline: "Buy 1 Get 1 (2027 Land Package) — Putrajaya City Tour, Batu Caves, Genting Cable Car, KL City Tour & KL Tower",
+    description:
+      "Includes Putrajaya City Tour, Batu Caves & Genting Highlands with 2-way cable car, and Kuala Lumpur City Tour with KL Tower Observation Deck.",
+    overview:
+      "A 4-day, 3-night Malaysia land-only getaway under our 2027 Buy 1 Get 1 offer (booking valid through 31st December 2026; travel valid through 28th February 2027). Begin with an enroute Putrajaya City Tour from Kuala Lumpur Airport, spend a full day at Batu Caves and cool Genting Highlands with a 2-way cable car ride, and discover Kuala Lumpur's iconic landmarks—Petronas Twin Towers, King's Palace, National Monument, National Mosque, Merdeka Square, Sultan Abdul Samad Building, and KL Tower Observation Deck. Flights and visa are excluded; meals are as per itinerary.",
+    highlights: [
+      "Buy 1 Get 1 Offer (Land Package Only) — Book by 31 Dec 2026, Travel until 28 Feb 2027",
+      "Private arrival & departure transfers from/to Kuala Lumpur International Airport (KUL)",
+      "Enroute Putrajaya City Tour on arrival day",
+      "Batu Caves en-route visit (approx. 30 mins) & Full-Day Genting Highlands excursion with 2-way Genting Cable Car",
+      "Half-Day Kuala Lumpur City Tour: Petronas Twin Towers, King's Palace, National Monument, National Mosque, Merdeka Square & Sultan Abdul Samad Building",
+      "KL Tower Observation Deck entry included",
+    ],
+    itinerary: [
+      {
+        day: "Day 01",
+        title: "Kuala Lumpur Airport (KUL) ➡️ Enroute Putrajaya City Tour ➡️ KL Hotel 🕌",
+        image: mm3,
+        description:
+          "Arrive at Kuala Lumpur International Airport (KUL) where your driver welcomes you. Proceed for an enroute Putrajaya City Tour showcasing Malaysia's picturesque administrative capital, bridges, and lakeside architecture before continuing to your Kuala Lumpur hotel for check-in and rest.",
+      },
+      {
+        day: "Day 02",
+        title: "Batu Caves & Full-Day Genting Highlands with 2-Way Cable Car ⛰️🚠",
+        image: mm4,
+        description:
+          "After breakfast, depart for a full-day excursion to Genting Highlands with an en-route 30-minute stop at Batu Caves to admire the towering golden Lord Murugan statue and colorful limestone staircase. Continue to Genting Highlands via a scenic two-way Genting Cable Car ride over the rainforest, and enjoy up to 8 hours exploring shopping outlets, dining, and entertainment at your own pace before returning to your Kuala Lumpur hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 03",
+        title: "Kuala Lumpur Half-Day City Tour & KL Tower Observation Deck 🏙️📸",
+        image: mm1,
+        description:
+          "After breakfast, discover Kuala Lumpur's iconic landmarks on a half-day city tour—enjoy photo stops at the Petronas Twin Towers, King's Palace (Istana Negara), National Monument, National Mosque (Masjid Negara, subject to opening hours), Independence Square (Merdeka Square), and the Sultan Abdul Samad Building. Also includes admission to the KL Tower Observation Deck for panoramic skyline views before returning to your hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 04",
+        title: "Private Departure Transfer to Kuala Lumpur Airport (KUL) ✈️",
+        image: mmMain,
+        description:
+          "After breakfast, check out from your Kuala Lumpur City Centre hotel. Meet your professional driver with luggage assistance for a smooth, timely private AC transfer to Kuala Lumpur International Airport (KUL) departure terminal for your onward flight.",
+        meals: "Breakfast",
+      },
+    ],
+    inclusions: [
+      "3 nights accommodation in Kuala Lumpur City Centre with daily breakfast",
+      "Private arrival and departure transfers from/to Kuala Lumpur International Airport (KUL)",
+      "Enroute Putrajaya City Tour on Day 1",
+      "Batu Caves en-route stop & Full-Day Genting Highlands excursion with 2-way Genting Cable Car ticket",
+      "Half-Day Kuala Lumpur City Tour & KL Tower Observation Deck admission",
+    ],
+    exclusions: [
+      "International airfare (flights not included — Land Package only)",
+      "Malaysia visa / MDAC assistance fees if applicable (visa not included)",
+      "Tourism tax payable directly at the hotel (approx. RM 10 per room per night)",
+      "Meals other than those specified in the itinerary",
+      "Personal expenses, optional attractions at Genting Highlands, tips, and travel insurance",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
+    ],
+    hotels: [
+      { city: "Kuala Lumpur", stay: "4★ City Centre Hotel", nights: "3 nights" },
+    ],
+    experiences: [
+      "Lakeside architecture of Putrajaya",
+      "Batu Caves rainbow steps & golden Lord Murugan statue",
+      "Two-way Genting Highlands cable car above the rainforest",
+      "Petronas Twin Towers, Merdeka Square & KL Tower Observation Deck",
+    ],
+    importantInfo: [
+      "Buy 1 Get 1 Offer (2027) — Land Packages Only (Flights & Visa excluded).",
+      "Booking Period: Valid until 31st December 2026.",
+      "Travel Period: Valid until 28th February 2027.",
+      "Modest dress code (shoulders and knees covered) is required at Batu Caves and National Mosque.",
+    ],
+    cancellation: [
+      "30–60 days before departure: 20% of trip cost retained",
+      "16–30 days before departure: 50% of trip cost retained",
+      "Less than 15 days before departure: 100% non-refundable",
+      "Cable car and attraction vouchers are non-refundable once issued.",
+    ],
+    faqs: [
+      {
+        q: "What are the booking and travel dates for this Buy 1 Get 1 offer?",
+        a: "Bookings must be completed by 31st December 2026, for travel valid through 28th February 2027.",
+      },
+      {
+        q: "Are flights and visa included in this Malaysia Land Package?",
         a: "No, this is a Land Package only — international flights and visa fees are excluded. Meals are as per the itinerary.",
       },
     ],
