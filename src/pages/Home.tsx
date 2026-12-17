@@ -1,6 +1,7 @@
 import { Hero } from "../components/Hero";
 import { TrustBar } from "../components/TrustBar";
 import { GroupDepartures } from "../sections/Packages";
+import { BuyOneGetOneSection } from "../sections/BuyOneGetOne";
 import {
   CustomTripSection,
   HowItWorks,
@@ -37,6 +38,7 @@ export function Home() {
     <>
       <Hero />
       <GroupDepartures />
+      <BuyOneGetOneSection />
       {/* <FeaturedPackages /> — "Trips Worth Taking" (commented out) */}
       <InspirationSection />
       <CustomTripSection />

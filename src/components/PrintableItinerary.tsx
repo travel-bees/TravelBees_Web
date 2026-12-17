@@ -288,7 +288,9 @@ export function PrintableItinerary({
                   <tr className="border-b border-black font-bold text-red-600">
                     <td className="border-r border-black py-1 px-3">Package Cost Per Person</td>
                     <td className="border-r border-black py-1 px-3 text-sm">
-                      {effectivePriceLabel}/-{pkg.hideGst ? "" : " + 5% GST"} Per Person
+                      {effectivePriceLabel === "Price on Request"
+                        ? "Price on Request"
+                        : `${effectivePriceLabel}/-${pkg.hideGst ? "" : " + 5% GST"} Per Person`}
                     </td>
                     <td className="py-1 px-3 text-center">-</td>
                   </tr>

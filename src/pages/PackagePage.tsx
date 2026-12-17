@@ -231,7 +231,7 @@ export function PackagePage({ slug }: { slug: string }) {
           </span>
           <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white/[0.06] border border-gold-500/20 rounded-full text-gold-300 text-xs sm:text-sm font-medium">
             <Icon name="users" className="w-3.5 h-3.5 text-gold-400" />
-            Max 25 People · Group &amp; Private
+            Min 2 People · Private
           </span>
           <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white/[0.06] border border-gold-500/20 rounded-full text-gold-300 text-xs sm:text-sm font-medium">
             <Icon name="plane" className="w-3.5 h-3.5 text-gold-400" />

@@ -123,7 +123,8 @@ export function GenerateItineraryPage() {
   const formattedCheckIn = checkInDate ? formatDateDisplay(checkInDate) : undefined;
   const formattedCheckOut = checkOutDate ? formatDateDisplay(checkOutDate) : undefined;
   const numericPrice = Number(String(price).replace(/[^0-9]/g, "")) || pkg.price;
-  const formattedPriceLabel = `₹${numericPrice.toLocaleString("en-IN")}`;
+  const formattedPriceLabel =
+    numericPrice > 0 ? `₹${numericPrice.toLocaleString("en-IN")}` : pkg.priceLabel;
 
   return (
     <div className="min-h-screen bg-[#070e1b] text-cream">
