@@ -1923,8 +1923,8 @@ export const packages: TravelPackage[] = [
   },
   {
     slug: "bali-bogo-2027",
-    name: "Bali - Island Dreams",
-    destination: "Bali",
+    name: "Island Magic",
+    destination: "Bali, Indonesia",
     region: "International",
     category: "International",
     duration: "4N / 5D",
@@ -2051,8 +2051,8 @@ export const packages: TravelPackage[] = [
   },
   {
     slug: "phuket-bogo-2027",
-    name: "Phuket — Tropical Thailand",
-    destination: "Phuket",
+    name: "Tropical Pulse ",
+    destination: "Phuket, Thailand",
     region: "International",
     category: "International",
     duration: "4N / 5D",
@@ -2172,8 +2172,8 @@ export const packages: TravelPackage[] = [
   },
   {
     slug: "hanoi-bogo-2027",
-    name: "Hanoi — Peaceful Chaos",
-    destination: "Hanoi · Ha Long Bay · Tam Coc",
+    name: "Peaceful Chaos",
+    destination: "Hanoi, Vietnam",
     region: "International",
     category: "International",
     duration: "4N / 5D",
@@ -2292,8 +2292,8 @@ export const packages: TravelPackage[] = [
   },
   {
     slug: "malaysia-bogo-2027",
-    name: "Malaysia — Kuala Lumpur & Genting",
-    destination: "Kuala Lumpur · Putrajaya · Genting Highlands",
+    name: "Skyline Marvel",
+    destination: "Kuala Lumpur, Malaysia",
     region: "International",
     category: "International",
     duration: "3N / 4D",
