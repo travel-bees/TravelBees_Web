@@ -239,7 +239,9 @@ export function InspirationSection() {
                   </span>
                 ) : (
                   <span className="rounded-full border border-white/15 bg-ink-950/70 px-2.5 py-0.5 text-[11px] font-semibold text-gold-300 backdrop-blur-md">
-                    From ₹{destination.startingPrice.toLocaleString("en-IN")}
+                    {destination.startingPrice > 0
+                      ? `From ₹${destination.startingPrice.toLocaleString("en-IN")}`
+                      : "Price on Request/-"}
                   </span>
                 )}
               </div>

@@ -6,6 +6,7 @@ import malaysiaImg from "../images/International/Malaysia.jpg";
 import singaporeImg from "../images/International/Singapore.jpg";
 import thailandImg from "../images/International/Thailand.jfif";
 import vietnamImg from "../images/International/Vietnam.avif";
+import bakuImg from "../images/Baku BOGO/baku-skyline.jpg";
 import andamanImg from "../images/Domestic/Andaman.jpg";
 import keralaImg from "../images/Domestic/Kerela.jpg";
 import rajasthanImg from "../images/Domestic/Rajasthan.jpg";
@@ -105,6 +106,19 @@ export const internationalDestinations: Destination[] = [
     blurb:
       "Ha Long Bay at sunrise, Hoi An's lantern lanes and a bowl of pho for breakfast. Vietnam is the rare place that is both budget-friendly and genuinely spectacular.",
     highlights: ["Ha Long Bay cruise", "Hoi An ancient town", "Hanoi street food"],
+  },
+  {
+    slug: "azerbaijan",
+    name: "Azerbaijan",
+    descriptor: "Land of Fire & Caucasus Peaks",
+    imageId: bakuImg,
+    region: "International",
+    bestTime: "Apr – Jun · Sep – Oct · Winter Ski (Dec – Feb)",
+    idealFor: "Couples, families, culture & mountain lovers",
+    startingPrice: 0,
+    blurb:
+      "Where Caspian Sea boulevards and futuristic Flame Towers meet ancient walled Old City alleys, bubbling mud volcanoes, striped Candy Cane Mountains, and snow-dusted Caucasus resorts.",
+    highlights: ["Baku Old City & Flame Towers", "Gobustan & Mud Volcanoes", "Shahdag & Ateshgah Fire Temple"],
   },
   {
     slug: "japan",

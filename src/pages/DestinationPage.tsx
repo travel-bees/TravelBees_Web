@@ -15,7 +15,11 @@ export function DestinationPage({ slug }: { slug: string }) {
 
   useSeo({
     title: destination
-      ? `${destination.name} Holidays · From ₹${destination.startingPrice.toLocaleString("en-IN")} | Travelbees`
+      ? `${destination.name} Holidays · ${
+          destination.startingPrice > 0
+            ? `From ₹${destination.startingPrice.toLocaleString("en-IN")}`
+            : "Price on Request"
+        } | Travelbees`
       : "Destination not found | Travelbees",
     description: destination
       ? `${destination.blurb} Plan a ${destination.name.toLowerCase()} holiday with Travelbees — itineraries, visas and stays handled.`
@@ -91,7 +95,9 @@ export function DestinationPage({ slug }: { slug: string }) {
                 Starting from
               </span>
               <span className="text-[2rem] font-extrabold tracking-tight text-gold-300">
-                ₹{destination.startingPrice.toLocaleString("en-IN")}
+                {destination.startingPrice > 0
+                  ? `₹${destination.startingPrice.toLocaleString("en-IN")}`
+                  : "Price on Request/-"}
               </span>
               <span className="ml-2 text-[13px] text-cream/55">per person*</span>
             </div>

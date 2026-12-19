@@ -36,6 +36,11 @@ import hnHotel from "../images/Hanoi BOGO/hanoi-hotel.jpg";
 import hnHalong from "../images/Hanoi BOGO/halong-bay.jpg";
 import hnTamCoc from "../images/Hanoi BOGO/tam-coc.jpg";
 
+import bkSkyline from "../images/Baku BOGO/baku-skyline.jpg";
+import bkGobustan from "../images/Baku BOGO/gobustan-mud-volcanoes.jpg";
+import bkShahdag from "../images/Baku BOGO/shahdag-mountains.jpg";
+import bkAteshgah from "../images/Baku BOGO/yanardag-ateshgah.jpg";
+
 import tbMain from "../images/Tropical Bali/main.jpg";
 import tb1 from "../images/Tropical Bali/1.jfif";
 import tb2 from "../images/Tropical Bali/2.jfif";
@@ -2400,6 +2405,254 @@ export const packages: TravelPackage[] = [
       {
         q: "Are flights and visa included in this Malaysia Land Package?",
         a: "No, this is a Land Package only — international flights and visa fees are excluded. Meals are as per the itinerary.",
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: "dubai-bogo-2027",
+    name: "Seamless Luxury",
+    destination: "Dubai, UAE",
+    region: "International",
+    category: "International",
+    duration: "4N / 5D",
+    nights: 4,
+    tripType: "Land Package · Buy 1 Get 1",
+    styles: ["Buy 1 Get 1", "Land Package", "Luxury", "Private", "Family"],
+    startingCity: "Dubai (DXB) · Land Only",
+    bestTime: "Book by 31 Dec 2026 · Travel by 28 Feb 2027",
+    price: 89999,
+    priceLabel: "₹89,999",
+    originalPrice: 110000,
+    originalPriceLabel: "₹1,10,000",
+    mealPlan: "Meals as per itinerary",
+    imageId: dubaiImg,
+    galleryIds: [28350360, 17645589, 12565188, 4857556],
+    tagline: "Buy 1 Get 1 (2027 Land Package) — Marina Dhow Cruise, Dubai City Tour, Burj Khalifa 124th Floor, Desert Safari & Miracle Garden / Global Village",
+    description:
+      "Includes Dubai Marina Dhow Cruise Dinner, Half-Day Dubai City Tour, Burj Khalifa 124th Floor, Desert Safari with BBQ Dinner, and Miracle Garden & Global Village.",
+    overview:
+      "A 5-day, 4-night Dubai land-only luxury escape under our 2027 Buy 1 Get 1 offer (booking valid through 31st December 2026; travel valid through 28th February 2027). Begin with private DXB Airport transfers and an evening Dubai Marina Dhow Cruise with buffet dinner, explore iconic modern and historic Dubai landmarks, ascend to Burj Khalifa's 124th Floor followed by an exhilarating Desert Safari with BBQ dinner and live shows, and immerse yourself in Miracle Garden & Global Village. Flights and visa are excluded; meals are as per itinerary.",
+    highlights: [
+      "Buy 1 Get 1 Offer (Land Package Only) — Book by 31 Dec 2026, Travel until 28 Feb 2027",
+      "Private arrival & departure transfers from/to Dubai International Airport (DXB)",
+      "Evening Dubai Marina Dhow Cruise with buffet dinner & onboard entertainment",
+      "Half-Day Dubai City Tour: Jumeirah Beach, Burj Al Arab, Palm Jumeirah, Atlantis, Dubai Marina, Al Fahidi, Dubai Creek & Gold/Spice Souks",
+      "Dubai Mall & Burj Khalifa At The Top (124th Floor) 360° observation deck",
+      "Desert Safari with dune bashing, sunset photo stop, camel ride, sandboarding, henna, Tanoura/belly dance & BBQ buffet dinner",
+      "Dubai Miracle Garden & Global Village entry with transfers",
+    ],
+    itinerary: [
+      {
+        day: "Day 01",
+        title: "Arrival at Dubai (DXB) ➡️ Hotel Check-In & Marina Dhow Cruise Dinner 🛳️",
+        image: 28350360,
+        description:
+          "Arrive at Dubai International Airport (DXB), where your professional driver greets you with luggage assistance for a smooth private AC transfer directly to your Dubai hotel. In the evening, transfer to Dubai Marina and board a traditional Dhow Cruise—glide past the illuminated waterfront skyline while enjoying a buffet dinner and onboard entertainment before returning to your hotel.",
+        meals: "Dinner",
+      },
+      {
+        day: "Day 02",
+        title: "Half-Day Dubai City Tour: Coastline, Downtown & Old Dubai 🏙️🕌",
+        image: dubaiImg,
+        description:
+          "After breakfast, embark on a guided Dubai city tour in an AC vehicle. Enjoy coastal views at Jumeirah Beach, photo stops at Burj Al Arab and Atlantis, The Palm along Palm Jumeirah, drive past Dubai Marina and Sheikh Zayed Road to Downtown Dubai for Burj Khalifa views, and explore historic Al Fahidi, Dubai Creek, and the Gold & Spice Souks before returning to your hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 03",
+        title: "Dubai Mall, Burj Khalifa 124th Floor & Afternoon Desert Safari 🔥🏜️",
+        image: 17645589,
+        description:
+          "After breakfast, visit Dubai Mall and ascend the high-speed elevator to Burj Khalifa At The Top (124th Floor) for 360° panoramic views of the city, Palm Jumeirah, and the Arabian Gulf. In the afternoon, head to the desert for thrilling dune bashing, sunset photos, camel riding, sandboarding, henna painting, Arabic refreshments, Tanoura and belly dance shows, and a lavish BBQ buffet dinner (veg & non-veg) at a Bedouin-style camp.",
+        meals: "Breakfast & BBQ Dinner",
+      },
+      {
+        day: "Day 04",
+        title: "Dubai Miracle Garden & Global Village Multicultural Tour 🌸🎡",
+        image: 4857556,
+        description:
+          "After breakfast, transfer to Dubai Miracle Garden to stroll through millions of blooming flowers, themed gardens, and creative floral installations. Continue to Global Village Dubai to explore international pavilions, handicraft shopping, global street food, and live cultural performances at your own pace before returning to your hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 05",
+        title: "Private Departure Transfer to Dubai Airport (DXB) ✈️",
+        image: 12565188,
+        description:
+          "After breakfast, meet your professional driver at your Dubai hotel with luggage assistance for a comfortable, punctual private AC transfer directly to your departure terminal at Dubai International Airport (DXB).",
+        meals: "Breakfast",
+      },
+    ],
+    inclusions: [
+      "4 nights accommodation in Dubai with daily breakfast",
+      "Private arrival and departure transfers from/to Dubai International Airport (DXB)",
+      "Evening Dubai Marina Dhow Cruise with buffet dinner & onboard entertainment",
+      "Half-Day Dubai City Tour with AC vehicle & driver",
+      "Dubai Mall & Burj Khalifa At The Top (124th Floor) entry tickets",
+      "Afternoon Desert Safari with dune bashing, camp activities, live shows & BBQ buffet dinner",
+      "Dubai Miracle Garden & Global Village entry tickets with transfers",
+    ],
+    exclusions: [
+      "International airfare (flights not included — Land Package only)",
+      "UAE tourist visa fees (visa not included)",
+      "Tourism Dirham fee (payable directly at hotel check-in as per UAE law)",
+      "Meals other than those specified in the itinerary",
+      "Personal expenses, tips, and travel insurance",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
+    ],
+    hotels: [
+      { city: "Dubai", stay: "4★ / 5★ Hotel", nights: "4 nights" },
+    ],
+    experiences: [
+      "Traditional Dhow Cruise dinner along Dubai Marina",
+      "Burj Al Arab, Palm Jumeirah & Old Dubai Gold/Spice Souks",
+      "Burj Khalifa At The Top (124th Floor) 360° observation deck",
+      "Red-dune Desert Safari with BBQ dinner & Tanoura dance",
+      "Dubai Miracle Garden & Global Village",
+    ],
+    importantInfo: [
+      "Buy 1 Get 1 Offer (2027) — Land Packages Only (Flights & Visa excluded).",
+      "Booking Period: Valid until 31st December 2026.",
+      "Travel Period: Valid until 28th February 2027.",
+      "Live entertainment during Desert Safari and Dhow Cruise is subject to local regulations and operator schedule.",
+    ],
+    cancellation: [
+      "30–60 days before departure: 20% of trip cost retained",
+      "16–30 days before departure: 50% of trip cost retained",
+      "Less than 15 days before departure: 100% non-refundable",
+      "Attraction tickets and cruise vouchers are non-refundable once issued.",
+    ],
+    faqs: [
+      {
+        q: "What are the booking and travel dates for this Buy 1 Get 1 offer?",
+        a: "Bookings must be completed by 31st December 2026, for travel valid through 28th February 2027.",
+      },
+      {
+        q: "Are flights and UAE visa included in this Dubai Land Package?",
+        a: "No, this is a Land Package only — international flights and UAE visa fees are excluded. Meals are as per the itinerary.",
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: "baku-bogo-2027",
+    name: "Firelit Horizons",
+    destination: "Baku, Azerbaijan",
+    region: "International",
+    category: "International",
+    duration: "4N / 5D",
+    nights: 4,
+    tripType: "Land Package · Buy 1 Get 1",
+    styles: ["Buy 1 Get 1", "Land Package", "Private", "Couples", "Family"],
+    startingCity: "Baku (GYD) · Land Only",
+    bestTime: "Book by 31 Dec 2026 · Travel by 28 Feb 2027",
+    price: 54999,
+    priceLabel: "₹54,999",
+    originalPrice: 74999,
+    originalPriceLabel: "₹74,999",
+    mealPlan: "Meals as per itinerary",
+    imageId: bkSkyline,
+    galleryIds: [bkSkyline, bkGobustan, bkShahdag, bkAteshgah],
+    tagline: "Buy 1 Get 1 (2027 Land Package) — Baku, Gobustan & Mud Volcanoes, Candy Cane Mountains, Shahdag & Absheron Fire Temple",
+    description:
+      "Includes Gobustan Petroglyphs & Mud Volcanoes, Candy Cane Mountains & Shahdag Mountain Resort, and Absheron Peninsula's Ateshgah Fire Temple & Yanar Dag.",
+    overview:
+      "A 5-day, 4-night Baku & Azerbaijan land-only discovery under our 2027 Buy 1 Get 1 offer (booking valid through 31st December 2026; travel valid through 28th February 2027). Enjoy seamless private airport transfers in Baku, explore prehistoric petroglyphs and bubbling mud volcanoes at Gobustan, marvel at the red-white striped Candy Cane Mountains and Greater Caucasus peaks at Shahdag Mountain Resort, and witness the eternal flames of Ateshgah Fire Temple and Yanar Dag on the Absheron Peninsula. Flights and visa are excluded; meals are as per itinerary.",
+    highlights: [
+      "Buy 1 Get 1 Offer (Land Package Only) — Book by 31 Dec 2026, Travel until 28 Feb 2027",
+      "Private arrival & departure transfers from/to Heydar Aliyev International Airport (GYD)",
+      "Half-Day Gobustan Excursion: Gobustan Museum, prehistoric Petroglyphs & Mud Volcanoes by local 4x4/taxi",
+      "Full-Day Northern Azerbaijan Tour: Candy Cane Mountains (Khizi) & Shahdag Mountain Resort in the Greater Caucasus",
+      "Half-Day Absheron Peninsula Tour: Historic Ateshgah Fire Temple & Yanar Dag (Burning Mountain)",
+    ],
+    itinerary: [
+      {
+        day: "Day 01",
+        title: "Arrival in Baku (GYD) ➡️ Hotel Check-In & Leisure 🏙️",
+        image: bkSkyline,
+        description:
+          "Arrive at Heydar Aliyev International Airport (GYD), where your driver greets you at the arrival hall with luggage assistance for a smooth private transfer to your Baku hotel. Complete check-in and spend the rest of the day relaxing or exploring Baku at leisure.",
+      },
+      {
+        day: "Day 02",
+        title: "Gobustan National Park, Petroglyphs & Mud Volcanoes 🪨🌋",
+        image: bkGobustan,
+        description:
+          "After breakfast, head out for a half-day Gobustan excursion. Visit the Gobustan Museum and protected archaeological site to explore ancient prehistoric rock carvings and petroglyphs, then transfer by local taxi/4x4 vehicle to see Azerbaijan's famous bubbling Mud Volcanoes before returning to your Baku hotel.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 03",
+        title: "Candy Cane Mountains (Khizi) & Shahdag Mountain Resort 🏔️❄️",
+        image: bkShahdag,
+        description:
+          "After breakfast, set off for a full-day scenic drive through northern Azerbaijan's mountains and countryside. Stop en route at the photogenic red-white striped Candy Cane Mountains (Khizi) for panoramic views and walks, then continue to Shahdag Mountain Resort in the Greater Caucasus for breathtaking alpine scenery and optional cable car, alpine coaster, zipline, or skiing before returning to Baku.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 04",
+        title: "Absheron Peninsula: Ateshgah Fire Temple & Yanar Dag 🔥🕌",
+        image: bkAteshgah,
+        description:
+          "After breakfast, embark on a half-day tour of the Absheron Peninsula. Visit the historic Ateshgah Fire Temple and continue to Yanar Dag (Burning Mountain) to witness its natural eternal flames, with an optional tea/snacks break. Return to Baku with free time for leisure and shopping.",
+        meals: "Breakfast",
+      },
+      {
+        day: "Day 05",
+        title: "Departure Transfer to Baku Airport (GYD) ✈️",
+        image: bkSkyline,
+        description:
+          "Enjoy breakfast at the hotel (subject to flight schedule) and complete check-out. Meet your driver at the hotel lobby for a comfortable private transfer to Heydar Aliyev International Airport (GYD) departure terminal for your onward flight.",
+        meals: "Breakfast",
+      },
+    ],
+    inclusions: [
+      "4 nights accommodation in Baku with daily breakfast",
+      "Private arrival and departure transfers from/to Heydar Aliyev International Airport (GYD)",
+      "Half-Day Gobustan excursion (Museum, Petroglyphs & Mud Volcanoes via local taxi/4x4)",
+      "Full-Day Candy Cane Mountains (Khizi) & Shahdag Mountain Resort excursion",
+      "Half-Day Absheron Peninsula tour (Ateshgah Fire Temple & Yanar Dag)",
+    ],
+    exclusions: [
+      "International airfare (flights not included — Land Package only)",
+      "Azerbaijan ASAN e-Visa fees (visa not included)",
+      "Optional Shahdag activities (cable car, alpine coaster, zipline, skiing) & snacks/tea",
+      "Meals other than those specified in the itinerary",
+      "Personal expenses, tips, and travel insurance",
+      "GST – 5% government service tax",
+      "TCS – 2% (refundable tax credit)",
+    ],
+    hotels: [
+      { city: "Baku", stay: "4★ Hotel", nights: "4 nights" },
+    ],
+    experiences: [
+      "Prehistoric Gobustan Petroglyphs & bubbling Mud Volcanoes",
+      "Red-and-white striped Candy Cane Mountains of Khizi",
+      "Greater Caucasus alpine views at Shahdag Mountain Resort",
+      "Historic Ateshgah Fire Temple & Yanar Dag eternal flame",
+    ],
+    importantInfo: [
+      "Buy 1 Get 1 Offer (2027) — Land Packages Only (Flights & Visa excluded).",
+      "Booking Period: Valid until 31st December 2026.",
+      "Travel Period: Valid until 28th February 2027.",
+      "Passport must be valid for at least 6 months from the date of travel.",
+    ],
+    cancellation: [
+      "30–60 days before departure: 20% of trip cost retained",
+      "16–30 days before departure: 50% of trip cost retained",
+      "Less than 15 days before departure: 100% non-refundable",
+      "Excursion and attraction vouchers are non-refundable once issued.",
+    ],
+    faqs: [
+      {
+        q: "What are the booking and travel dates for this Buy 1 Get 1 offer?",
+        a: "Bookings must be completed by 31st December 2026, for travel valid through 28th February 2027.",
+      },
+      {
+        q: "Are flights and Azerbaijan visa included in ₹54,999/-?",
+        a: "No, this is a Land Package only — international flights and Azerbaijan e-Visa fees are excluded. Meals are as per the itinerary.",
       },
     ],
     featured: false,

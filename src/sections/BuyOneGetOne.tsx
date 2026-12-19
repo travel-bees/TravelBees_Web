@@ -10,6 +10,8 @@ const bogoSlugs = [
   "phuket-bogo-2027",
   "hanoi-bogo-2027",
   "malaysia-bogo-2027",
+  "dubai-bogo-2027",
+  "baku-bogo-2027",
 ];
 
 export function BuyOneGetOneSection() {
